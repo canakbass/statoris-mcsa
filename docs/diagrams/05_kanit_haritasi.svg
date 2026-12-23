@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 744" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="744" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#0F2544">Kanıt Haritası — Hangi Öznitelik Hangi Kovayı Gösterir?</text>
+  <text x="40" y="68" font-size="14" fill="#475569">● birincil kanıt   ○ destekleyici   — ilgisiz.   Son sütun: 1F Hızlı Pilot modunda hesaplanabilir mi?</text>
+
+  <!-- başlıklar: kolonlar -->
+  <!-- kolon x merkezleri: ad 40..400, K1 480, K2 610, K3 740, K4 870, 1F 1010 -->
+  <rect x="40" y="88" width="1120" height="52" fill="#0F2544" rx="6"/>
+  <g font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="220" y="120">Öznitelik</text>
+    <text x="480" y="112">1 · Şebeke</text><text x="480" y="130" font-size="12" font-weight="400">/ Pano</text>
+    <text x="610" y="112">2 · Proses</text><text x="610" y="130" font-size="12" font-weight="400">/ Yük</text>
+    <text x="740" y="112">3 · Motor</text><text x="740" y="130" font-size="12" font-weight="400">İçi</text>
+    <text x="870" y="112">4 · Mekanik</text><text x="870" y="130" font-size="12" font-weight="400">/ Aktarma</text>
+    <text x="1010" y="112">1F modunda?</text>
+    <text x="1110" y="112" font-size="12">yol</text>
+  </g>
+
+  <g font-size="13">
+    <!-- satır yüksekliği 44, başlangıç y=140 -->
+    <rect x="40" y="140" width="1120" height="44" fill="#F8FAFC"/>
+    <text x="56" y="167" fill="#0F2544" font-weight="600">VUF — gerilim dengesizliği</text>
+    <text x="480" y="168" font-size="20" fill="#0F2544" text-anchor="middle">●</text><text x="610" y="167" fill="#94A3B8" text-anchor="middle">—</text><text x="740" y="167" fill="#94A3B8" text-anchor="middle">—</text><text x="870" y="167" fill="#94A3B8" text-anchor="middle">—</text>
+    <text x="1010" y="167" fill="#B91C1C" font-weight="700" text-anchor="middle">✗</text><text x="1110" y="167" fill="#475569" text-anchor="middle" font-size="12">hızlı</text>
+
+    <text x="56" y="211" fill="#0F2544" font-weight="600">THD_V · 5./7. harmonik</text>
+    <text x="480" y="212" font-size="20" fill="#0F2544" text-anchor="middle">●</text><text x="610" y="211" fill="#94A3B8" text-anchor="middle">—</text><text x="740" y="211" fill="#94A3B8" text-anchor="middle">—</text><text x="870" y="211" fill="#94A3B8" text-anchor="middle">—</text>
+    <text x="1010" y="211" fill="#D97706" font-weight="700" text-anchor="middle">kısmi (tek faz)</text><text x="1110" y="211" fill="#475569" text-anchor="middle" font-size="12">hızlı</text>
+
+    <rect x="40" y="228" width="1120" height="44" fill="#F8FAFC"/>
+    <text x="56" y="255" fill="#0F2544" font-weight="600">Kontak olay sayacı</text>
+    <text x="480" y="256" font-size="20" fill="#0F2544" text-anchor="middle">●</text><text x="610" y="255" fill="#94A3B8" text-anchor="middle">—</text><text x="740" y="255" fill="#94A3B8" text-anchor="middle">—</text><text x="870" y="255" fill="#94A3B8" text-anchor="middle">—</text>
+    <text x="1010" y="255" fill="#0D9488" font-weight="700" text-anchor="middle">✓</text><text x="1110" y="255" fill="#475569" text-anchor="middle" font-size="12">hızlı</text>
+
+    <text x="56" y="299" fill="#0F2544" font-weight="600">I₂ artığı = I₂ − Yₙ·V₂ (fazör)</text>
+    <text x="480" y="300" font-size="20" fill="#0F2544" text-anchor="middle">○</text><text x="610" y="299" fill="#94A3B8" text-anchor="middle">—</text><text x="740" y="300" font-size="20" fill="#0F2544" text-anchor="middle">●</text><text x="870" y="299" fill="#94A3B8" text-anchor="middle">—</text>
+    <text x="1010" y="299" fill="#B91C1C" font-weight="700" text-anchor="middle">✗</text><text x="1110" y="299" fill="#475569" text-anchor="middle" font-size="12">hızlı</text>
+
+    <rect x="40" y="316" width="1120" height="44" fill="#F8FAFC"/>
+    <text x="56" y="343" fill="#0F2544" font-weight="600">I₂/I₁ (ham negatif sıra akım)</text>
+    <text x="480" y="344" font-size="20" fill="#0F2544" text-anchor="middle">○</text><text x="610" y="343" fill="#94A3B8" text-anchor="middle">—</text><text x="740" y="344" font-size="20" fill="#0F2544" text-anchor="middle">○</text><text x="870" y="343" fill="#94A3B8" text-anchor="middle">—</text>
+    <text x="1010" y="343" fill="#0D9488" font-weight="700" text-anchor="middle">✓ (kaynağı belirsiz)</text><text x="1110" y="343" fill="#475569" text-anchor="middle" font-size="12">hızlı</text>
+
+    <text x="56" y="387" fill="#0F2544" font-weight="600">BRB yan bantları f(1±2s)</text>
+    <text x="480" y="387" fill="#94A3B8" text-anchor="middle">—</text><text x="610" y="387" fill="#94A3B8" text-anchor="middle">—</text><text x="740" y="388" font-size="20" fill="#0F2544" text-anchor="middle">●</text><text x="870" y="387" fill="#94A3B8" text-anchor="middle">—</text>
+    <text x="1010" y="387" fill="#0D9488" font-weight="700" text-anchor="middle">✓ (yük ≥ %40)</text><text x="1110" y="387" fill="#475569" text-anchor="middle" font-size="12">yavaş</text>
+
+    <rect x="40" y="404" width="1120" height="44" fill="#F8FAFC"/>
+    <text x="56" y="431" fill="#0F2544" font-weight="600">Eksantriklik f ± fᵣ</text>
+    <text x="480" y="431" fill="#94A3B8" text-anchor="middle">—</text><text x="610" y="431" fill="#94A3B8" text-anchor="middle">—</text><text x="740" y="432" font-size="20" fill="#0F2544" text-anchor="middle">○</text><text x="870" y="432" font-size="20" fill="#0F2544" text-anchor="middle">●</text>
+    <text x="1010" y="431" fill="#0D9488" font-weight="700" text-anchor="middle">✓</text><text x="1110" y="431" fill="#475569" text-anchor="middle" font-size="12">yavaş</text>
+
+    <text x="56" y="475" fill="#0F2544" font-weight="600">Rulman f ± BPFO / BPFI</text>
+    <text x="480" y="475" fill="#94A3B8" text-anchor="middle">—</text><text x="610" y="475" fill="#94A3B8" text-anchor="middle">—</text><text x="740" y="475" fill="#94A3B8" text-anchor="middle">—</text><text x="870" y="476" font-size="20" fill="#0F2544" text-anchor="middle">●</text>
+    <text x="1010" y="475" fill="#0D9488" font-weight="700" text-anchor="middle">✓</text><text x="1110" y="475" fill="#475569" text-anchor="middle" font-size="12">yavaş</text>
+
+    <rect x="40" y="492" width="1120" height="44" fill="#F8FAFC"/>
+    <text x="56" y="519" fill="#0F2544" font-weight="600">Akım zarfı 1–5 kHz</text>
+    <text x="480" y="519" fill="#94A3B8" text-anchor="middle">—</text><text x="610" y="520" font-size="20" fill="#0F2544" text-anchor="middle">○</text><text x="740" y="519" fill="#94A3B8" text-anchor="middle">—</text><text x="870" y="520" font-size="20" fill="#0F2544" text-anchor="middle">○</text>
+    <text x="1010" y="519" fill="#0D9488" font-weight="700" text-anchor="middle">✓</text><text x="1110" y="519" fill="#475569" text-anchor="middle" font-size="12">hızlı</text>
+
+    <text x="56" y="563" fill="#0F2544" font-weight="600">Sanal tork / güç ortalaması kayması</text>
+    <text x="480" y="563" fill="#94A3B8" text-anchor="middle">—</text><text x="610" y="564" font-size="20" fill="#0F2544" text-anchor="middle">●</text><text x="740" y="563" fill="#94A3B8" text-anchor="middle">—</text><text x="870" y="564" font-size="20" fill="#0F2544" text-anchor="middle">○</text>
+    <text x="1010" y="557" fill="#D97706" font-weight="700" text-anchor="middle">kısmi</text>
+    <text x="1010" y="573" fill="#D97706" font-size="11" text-anchor="middle">(dengeli V varsayımı)</text><text x="1110" y="563" fill="#475569" text-anchor="middle" font-size="12">hızlı</text>
+
+    <rect x="40" y="580" width="1120" height="44" fill="#F8FAFC"/>
+    <text x="56" y="607" fill="#0F2544" font-weight="600">Düşük frekanslı güç dalgalanması</text>
+    <text x="480" y="607" fill="#94A3B8" text-anchor="middle">—</text><text x="610" y="608" font-size="20" fill="#0F2544" text-anchor="middle">●</text><text x="740" y="607" fill="#94A3B8" text-anchor="middle">—</text><text x="870" y="607" fill="#94A3B8" text-anchor="middle">—</text>
+    <text x="1010" y="607" fill="#D97706" font-weight="700" text-anchor="middle">kısmi</text><text x="1110" y="607" fill="#475569" text-anchor="middle" font-size="12">yavaş</text>
+    <text x="56" y="651" fill="#0F2544" font-weight="600">Alışılmadık yük (λ öğrenilmiş aralık dışında)</text>
+    <text x="480" y="651" fill="#94A3B8" text-anchor="middle">—</text><text x="610" y="652" font-size="20" fill="#0F2544" text-anchor="middle">●</text><text x="740" y="651" fill="#94A3B8" text-anchor="middle">—</text><text x="870" y="652" font-size="20" fill="#0F2544" text-anchor="middle">○</text>
+    <text x="1010" y="651" fill="#0D9488" font-weight="700" text-anchor="middle">✓ (I/I_anma ile)</text><text x="1110" y="651" fill="#475569" text-anchor="middle" font-size="12">hızlı</text>
+  </g>
+
+  <!-- dikey ayırıcılar -->
+  <g stroke="#E2E8F0">
+    <line x1="410" y1="88" x2="410" y2="668"/><line x1="545" y1="88" x2="545" y2="668"/>
+    <line x1="675" y1="88" x2="675" y2="668"/><line x1="805" y1="88" x2="805" y2="668"/>
+    <line x1="935" y1="88" x2="935" y2="668"/><line x1="1080" y1="88" x2="1080" y2="668"/>
+  </g>
+
+  <text x="40" y="696" font-size="13" fill="#334155">Okuma örneği: I₂/I₁ yükseldi. Tam Modda VUF da yüksekse → Kova 1 (şebeke). VUF normal ama "I₂ artığı" yüksekse → Kova 3 (sargı) ya da motor tarafı gevşek bağlantı (ayırt edilemedi).</text>
+  <text x="40" y="718" font-size="13" fill="#B45309">1F modunda VUF ölçülemez → bu iki durum ayrılamaz; sistem "Şebeke veya sargı (1F modunda ayrılamaz)" der.</text>
+</svg>

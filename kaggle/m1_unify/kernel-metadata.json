@@ -1,0 +1,17 @@
+{
+  "id": "canakbasss/statoris-m1-unify",
+  "title": "statoris-m1-unify",
+  "code_file": "statoris_m1_unify.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "dippatel03/paderborn-db",
+    "antonionicassio3/kaist-rotating-machine-varying-load",
+    "rebecacunha/mit-short-circuit-flux-and-current-signals"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

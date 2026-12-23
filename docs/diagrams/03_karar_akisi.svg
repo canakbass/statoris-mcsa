@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="900" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#0F2544">Karar Akışı — Ham Skordan Bakım Eylemine</text>
+  <text x="40" y="68" font-size="14" fill="#475569">Önce "olağan dışı mı?" (etiketsiz), sonra "neden?" (fizik). Kör bir skor değil, kanıtlı bir yönlendirme.</text>
+
+  <!-- 1 -->
+  <rect x="380" y="92" width="440" height="50" rx="10" fill="#EFF6FF" stroke="#0284C7"/>
+  <text x="600" y="122" font-size="15" font-weight="600" fill="#0F2544" text-anchor="middle">Öznitelik vektörü (her ~16 s'de bir)</text>
+  <line x1="600" y1="142" x2="600" y2="166" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <!-- 2 kapı -->
+  <polygon points="600,170 800,215 600,260 400,215" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <text x="600" y="208" font-size="14" font-weight="700" fill="#92400E" text-anchor="middle">Durum kapısı</text>
+  <text x="600" y="228" font-size="12" fill="#334155" text-anchor="middle">kalite · çalışıyor · besleme · kararlı · yük</text>
+  <line x1="800" y1="215" x2="880" y2="215" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <text x="840" y="206" font-size="12" fill="#B45309" text-anchor="middle">hayır</text>
+  <rect x="884" y="190" width="270" height="50" rx="8" fill="#F1F5F9" stroke="#94A3B8"/>
+  <text x="1019" y="212" font-size="13" fill="#334155" text-anchor="middle">Skorlanmaz → ayrı olay</text>
+  <text x="1019" y="230" font-size="11" fill="#64748B" text-anchor="middle">ölçüm sorunu · besleme · alışılmadık yük (K2)</text>
+  <line x1="600" y1="260" x2="600" y2="286" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <text x="612" y="278" font-size="12" fill="#0D9488">evet → yük dilimi seçilir</text>
+
+  <!-- 3 normalize + skor -->
+  <rect x="300" y="290" width="600" height="74" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="600" y="314" font-size="15" font-weight="700" fill="#0F2544" text-anchor="middle">Dilime göre normalizasyon → anomali skorları</text>
+  <text x="600" y="336" font-size="13" fill="#334155" text-anchor="middle">Mahalanobis (şeffaf)  ·  TinyML otomatik kodlayıcı (INT8)</text>
+  <text x="600" y="354" font-size="11" fill="#0D9488" text-anchor="middle">referans: o motorun o yük dilimindeki kendi sağlam imzası</text>
+  <line x1="600" y1="364" x2="600" y2="388" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <!-- 4 trend -->
+  <rect x="300" y="392" width="600" height="60" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="600" y="416" font-size="15" font-weight="700" fill="#0F2544" text-anchor="middle">Seviye alarmı: eşik aşımı + kalıcılık</text>
+  <text x="600" y="438" font-size="12" fill="#475569" text-anchor="middle">eğim yalnız kategori için (hızla / yavaş / sabit) · basamak arızaları da yakalanır</text>
+  <line x1="600" y1="452" x2="600" y2="476" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <!-- 5 durumlar -->
+  <rect x="190" y="480" width="190" height="44" rx="22" fill="#ECFDF5" stroke="#0D9488"/>
+  <text x="285" y="508" font-size="14" font-weight="600" fill="#0D9488" text-anchor="middle">Normal</text>
+  <rect x="505" y="480" width="190" height="44" rx="22" fill="#FFFBEB" stroke="#D97706"/>
+  <text x="600" y="508" font-size="14" font-weight="600" fill="#B45309" text-anchor="middle">Erken Uyarı</text>
+  <rect x="820" y="480" width="190" height="44" rx="22" fill="#FEF2F2" stroke="#B91C1C"/>
+  <text x="915" y="508" font-size="14" font-weight="600" fill="#B91C1C" text-anchor="middle">Kritik</text>
+  <text x="285" y="545" font-size="11" fill="#64748B" text-anchor="middle">izlemeye devam</text>
+  <line x1="600" y1="524" x2="600" y2="566" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <path d="M915,524 C915,552 700,548 640,566" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <text x="1020" y="508" font-size="11" fill="#B91C1C">+ düğüm uyarı lambası</text>
+
+  <!-- 6 atama -->
+  <rect x="200" y="570" width="800" height="70" rx="10" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.6"/>
+  <text x="600" y="596" font-size="15" font-weight="700" fill="#0F2544" text-anchor="middle">Atama: hangi öznitelik grubu sürüklüyor? → fizik değişmezleri</text>
+  <text x="600" y="620" font-size="12" fill="#334155" text-anchor="middle">ör. "gerilim dengeli AMA negatif sıra artığı yüksek" → sargı ya da motor tarafı bağlantı · "yan bant bağımsız kayma ile kayıyor" → rotor</text>
+
+  <line x1="290" y1="640" x2="150" y2="672" stroke="#334155" stroke-width="1.6" marker-end="url(#ok)"/>
+  <line x1="460" y1="640" x2="385" y2="672" stroke="#334155" stroke-width="1.6" marker-end="url(#ok)"/>
+  <line x1="600" y1="640" x2="610" y2="672" stroke="#334155" stroke-width="1.6" marker-end="url(#ok)"/>
+  <line x1="740" y1="640" x2="835" y2="672" stroke="#334155" stroke-width="1.6" marker-end="url(#ok)"/>
+  <line x1="900" y1="640" x2="1055" y2="672" stroke="#334155" stroke-width="1.6" marker-end="url(#ok)"/>
+
+  <!-- kovalar -->
+  <g font-size="12">
+    <rect x="40" y="676" width="215" height="110" rx="8" fill="#FFFFFF" stroke="#0F2544" stroke-width="1.4"/>
+    <text x="147" y="698" font-size="14" font-weight="700" fill="#0F2544" text-anchor="middle">1 · Şebeke / Pano</text>
+    <text x="52" y="720" fill="#334155">VUF↑ · THD_V↑ · kontak olayı↑</text>
+    <text x="52" y="740" fill="#475569">Eylem: klemens, kontaktör,</text>
+    <text x="52" y="756" fill="#475569">besleme kontrolü</text>
+    <text x="52" y="776" fill="#D97706" font-size="11">1F modunda: sınırlı teşhis</text>
+
+    <rect x="270" y="676" width="215" height="110" rx="8" fill="#FFFFFF" stroke="#0F2544" stroke-width="1.4"/>
+    <text x="377" y="698" font-size="14" font-weight="700" fill="#0F2544" text-anchor="middle">2 · Proses / Yük</text>
+    <text x="282" y="720" fill="#334155">Tₑ/P kayması · LF dalgalanma</text>
+    <text x="282" y="738" fill="#334155">elektriksel imzalar normal</text>
+    <text x="282" y="758" fill="#475569">Eylem: emiş hattı, kavitasyon,</text>
+    <text x="282" y="774" fill="#475569">kuru çalışma, vana</text>
+
+    <rect x="500" y="676" width="215" height="110" rx="8" fill="#FFFFFF" stroke="#0F2544" stroke-width="1.4"/>
+    <text x="607" y="698" font-size="14" font-weight="700" fill="#0F2544" text-anchor="middle">3 · Motor İçi</text>
+    <text x="512" y="720" fill="#334155">I₂ artığı↑ (sargı)</text>
+    <text x="512" y="738" fill="#334155">f(1±2s) yan bant↑ (rotor)</text>
+    <text x="512" y="758" fill="#475569">Eylem: yedek motoru hazırla,</text>
+    <text x="512" y="774" fill="#475569">planlı duruşta değiştir</text>
+
+    <rect x="730" y="676" width="215" height="110" rx="8" fill="#FFFFFF" stroke="#0F2544" stroke-width="1.4"/>
+    <text x="837" y="698" font-size="14" font-weight="700" fill="#0F2544" text-anchor="middle">4 · Mekanik / Aktarma</text>
+    <text x="742" y="720" fill="#334155">f±fᵣ · f±BPFO/BPFI (zarf: destek)</text>
+    <text x="742" y="740" fill="#475569">Eylem: yağlama, kayış,</text>
+    <text x="742" y="756" fill="#475569">kaplin, rulman kontrolü</text>
+
+    <rect x="960" y="676" width="200" height="110" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.4" stroke-dasharray="6 3"/>
+    <text x="1060" y="698" font-size="14" font-weight="700" fill="#B45309" text-anchor="middle">Ayırt edilemedi</text>
+    <text x="972" y="720" fill="#334155">ör. gevşek bağlantı ↔ sargı</text>
+    <text x="972" y="738" fill="#334155">(ikisi de I₂ artığı↑)</text>
+    <text x="972" y="758" fill="#475569">Eylem: iki kontrol listesi</text>
+    <text x="972" y="774" fill="#475569">birlikte verilir</text>
+  </g>
+
+  <!-- kart -->
+  <line x1="600" y1="786" x2="600" y2="812" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <rect x="250" y="816" width="700" height="56" rx="10" fill="#0F2544"/>
+  <text x="600" y="840" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Uyarı kartı: kova · güven · kanıt listesi (değer vs öğrenilmiş aralık) · Türkçe eylem</text>
+  <text x="600" y="860" font-size="12" fill="#BAE6FD" text-anchor="middle">teknisyen onayı → yerel geçmiş → sonraki atamaları iyileştirir</text>
+</svg>

@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="okm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0284C7"/>
+    </marker>
+    <marker id="okk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="800" fill="#FFFFFF"/>
+
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#0F2544">Statoris — Genel Sistem Mimarisi</text>
+  <text x="40" y="68" font-size="14" fill="#475569">Ham sinyal cihazda işlenir; yalnız öznitelikler ve skorlar çıkar. Sistem yalnız tavsiye verir, otomasyona karışmaz. İnternet yok.</text>
+
+  <!-- SAHA -->
+  <rect x="40" y="110" width="210" height="96" rx="10" fill="#F1F5F9" stroke="#94A3B8"/>
+  <text x="145" y="138" font-size="15" font-weight="700" fill="#0F2544" text-anchor="middle">Saha</text>
+  <text x="145" y="160" font-size="13" fill="#334155" text-anchor="middle">3 faz asenkron motor</text>
+  <text x="145" y="178" font-size="13" fill="#334155" text-anchor="middle">+ pompa / fan</text>
+  <text x="145" y="196" font-size="11" fill="#64748B" text-anchor="middle">sensör montajı YOK</text>
+
+  <line x1="145" y1="206" x2="145" y2="262" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <text x="155" y="240" font-size="11" fill="#64748B">motor kablosu</text>
+
+  <!-- PANO -->
+  <rect x="40" y="266" width="210" height="150" rx="10" fill="#F1F5F9" stroke="#94A3B8"/>
+  <text x="145" y="292" font-size="15" font-weight="700" fill="#0F2544" text-anchor="middle">Elektrik panosu (MCC)</text>
+  <text x="60" y="318" font-size="13" fill="#334155">• 3× açılır-kapanır CT</text>
+  <text x="60" y="340" font-size="13" fill="#334155">• Tam Mod: 3× gerilim</text>
+  <text x="60" y="362" font-size="13" fill="#334155">• Hızlı Pilot: 1× 220 V</text>
+  <text x="60" y="388" font-size="11" fill="#D97706">1F: şebeke teşhisi sınırlı</text>
+  <text x="60" y="404" font-size="11" fill="#64748B">galvanik yalıtımlı</text>
+
+  <line x1="250" y1="340" x2="296" y2="340" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <!-- MCU -->
+  <rect x="300" y="100" width="440" height="560" rx="14" fill="#EFF6FF" stroke="#0284C7" stroke-width="2"/>
+  <text x="520" y="128" font-size="17" font-weight="700" fill="#0F2544" text-anchor="middle">Pano içi modül — MCU (STM32H7 / ESP32-S3)</text>
+  <text x="520" y="148" font-size="12" fill="#0284C7" text-anchor="middle">saf C99 · dinamik bellek yok · gerçek zamanlı</text>
+
+  <rect x="322" y="164" width="396" height="54" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="520" y="186" font-size="14" font-weight="600" fill="#0F2544" text-anchor="middle">24-bit eşzamanlı ADC, 6 kanal, 16 kHz</text>
+  <text x="520" y="206" font-size="12" fill="#475569" text-anchor="middle">kanal başına kazanç + faz kalibrasyonu</text>
+
+  <line x1="420" y1="218" x2="420" y2="238" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <line x1="620" y1="218" x2="620" y2="238" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <rect x="322" y="240" width="190" height="96" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="417" y="262" font-size="14" font-weight="600" fill="#0F2544" text-anchor="middle">A. Hızlı yol</text>
+  <text x="417" y="280" font-size="12" fill="#475569" text-anchor="middle">0,2 s çerçeve, 16 kHz</text>
+  <text x="417" y="300" font-size="12" fill="#334155" text-anchor="middle">RMS · P/Q/cosφ · I₂/I₁</text>
+  <text x="417" y="318" font-size="12" fill="#334155" text-anchor="middle">THD · sanal tork · zarf</text>
+
+  <rect x="528" y="240" width="190" height="96" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="623" y="262" font-size="14" font-weight="600" fill="#0F2544" text-anchor="middle">B. Yavaş yol</text>
+  <text x="623" y="280" font-size="12" fill="#475569" text-anchor="middle">1 kHz, 16,4 s pencere</text>
+  <text x="623" y="300" font-size="12" fill="#334155" text-anchor="middle">MCSA: f(1±2s), f±fᵣ</text>
+  <text x="623" y="318" font-size="12" fill="#334155" text-anchor="middle">f±BPFO/BPFI · LF güç</text>
+
+  <line x1="417" y1="336" x2="500" y2="360" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+  <line x1="623" y1="336" x2="540" y2="360" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <rect x="322" y="362" width="396" height="62" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <text x="520" y="386" font-size="14" font-weight="600" fill="#0F2544" text-anchor="middle">C. Durum kapısı</text>
+  <text x="520" y="406" font-size="12" fill="#475569" text-anchor="middle">veri kalitesi · çalışıyor · besleme · kararlı · yük λ (%20 … %120)</text>
+
+  <line x1="520" y1="424" x2="520" y2="444" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <rect x="322" y="446" width="396" height="76" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="520" y="470" font-size="14" font-weight="600" fill="#0F2544" text-anchor="middle">D. Anomali (yük dilimine göre)</text>
+  <text x="520" y="490" font-size="12" fill="#334155" text-anchor="middle">Mahalanobis (şeffaf temel) + TinyML otomatik kodlayıcı (INT8)</text>
+  <text x="520" y="510" font-size="12" fill="#0D9488" text-anchor="middle">yalnız çıkarım; model sunucuda sağlam veriyle eğitilir</text>
+
+  <line x1="520" y1="522" x2="520" y2="542" stroke="#334155" stroke-width="2" marker-end="url(#ok)"/>
+
+  <rect x="322" y="544" width="396" height="56" rx="8" fill="#FFFBEB" stroke="#D97706"/>
+  <text x="520" y="568" font-size="14" font-weight="600" fill="#B45309" text-anchor="middle">E. Yerel uyarı — sert eşikler</text>
+  <text x="520" y="588" font-size="12" fill="#92400E" text-anchor="middle">sunucudan bağımsız · yalnız uyarır, motoru DURDURMAZ</text>
+
+  <text x="540" y="626" font-size="12" font-style="italic" fill="#0284C7">Ham dalga formu cihazda kalır</text>
+  <text x="540" y="644" font-size="12" font-style="italic" fill="#0284C7">(servis modunda pencere alınır)</text>
+
+  <!-- RÖLE -->
+  <line x1="520" y1="600" x2="520" y2="700" stroke="#D97706" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+  <rect x="400" y="704" width="240" height="48" rx="8" fill="#FFFBEB" stroke="#D97706"/>
+  <text x="520" y="726" font-size="13" font-weight="600" fill="#B45309" text-anchor="middle">Uyarı lambası / siren</text>
+  <text x="520" y="743" font-size="11" fill="#92400E" text-anchor="middle">isteğe bağlı · kontaktöre bağlanmaz</text>
+
+  <!-- BAĞLANTI MCU -> SUNUCU -->
+  <line x1="740" y1="300" x2="826" y2="300" stroke="#0284C7" stroke-width="2.5" marker-end="url(#okm)"/>
+  <text x="783" y="278" font-size="11" fill="#0284C7" text-anchor="middle">Ethernet /</text>
+  <text x="783" y="291" font-size="11" fill="#0284C7" text-anchor="middle">RS-485 / Wi-Fi</text>
+  <text x="783" y="322" font-size="10" fill="#475569" text-anchor="middle">öznitelik +</text>
+  <text x="783" y="335" font-size="10" fill="#475569" text-anchor="middle">skor, ~16 s</text>
+
+  <line x1="826" y1="420" x2="740" y2="420" stroke="#0D9488" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ok)"/>
+  <text x="783" y="406" font-size="10" fill="#0D9488" text-anchor="middle">AE ağırlıkları</text>
+  <text x="783" y="442" font-size="10" fill="#0D9488" text-anchor="middle">+ dilim eşikleri</text>
+
+  <!-- SUNUCU -->
+  <rect x="830" y="100" width="330" height="560" rx="14" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+  <text x="995" y="128" font-size="17" font-weight="700" fill="#0F2544" text-anchor="middle">Tesis içi sunucu</text>
+  <text x="995" y="148" font-size="12" fill="#0D9488" text-anchor="middle">FastAPI · SQLite-WAL · internetsiz</text>
+
+  <rect x="850" y="166" width="290" height="70" rx="8" fill="#FFFFFF" stroke="#5EEAD4"/>
+  <text x="995" y="190" font-size="14" font-weight="600" fill="#0F2544" text-anchor="middle">F. Öğrenme (7–14 gün)</text>
+  <text x="995" y="210" font-size="12" fill="#475569" text-anchor="middle">dilim istatistikleri, AE eğitimi</text>
+  <text x="995" y="226" font-size="12" fill="#475569" text-anchor="middle">CORAL ile soğuk başlangıç</text>
+
+  <rect x="850" y="250" width="290" height="62" rx="8" fill="#FFFFFF" stroke="#5EEAD4"/>
+  <text x="995" y="274" font-size="14" font-weight="600" fill="#0F2544" text-anchor="middle">G. Trend</text>
+  <text x="995" y="294" font-size="12" fill="#475569" text-anchor="middle">EWMA + bozulma hızı (eğim)</text>
+
+  <rect x="850" y="326" width="290" height="86" rx="8" fill="#FFFFFF" stroke="#5EEAD4"/>
+  <text x="995" y="350" font-size="14" font-weight="600" fill="#0F2544" text-anchor="middle">H. Kova ataması</text>
+  <text x="995" y="370" font-size="12" fill="#475569" text-anchor="middle">fizik değişmezleri + grup katkıları</text>
+  <text x="995" y="390" font-size="12" fill="#475569" text-anchor="middle">4 kova · güven · kanıt listesi</text>
+  <text x="995" y="405" font-size="11" fill="#D97706" text-anchor="middle">gerekirse "ayırt edilemedi"</text>
+
+  <rect x="850" y="426" width="290" height="62" rx="8" fill="#FFFFFF" stroke="#5EEAD4"/>
+  <text x="995" y="450" font-size="14" font-weight="600" fill="#0F2544" text-anchor="middle">I. Türkçe web arayüzü</text>
+  <text x="995" y="470" font-size="12" fill="#475569" text-anchor="middle">uyarı kartı · trend · bakım eylemi</text>
+
+  <rect x="850" y="502" width="290" height="62" rx="8" fill="#FFFFFF" stroke="#5EEAD4"/>
+  <text x="995" y="526" font-size="14" font-weight="600" fill="#0F2544" text-anchor="middle">Teknisyen geri bildirimi</text>
+  <text x="995" y="546" font-size="12" fill="#475569" text-anchor="middle">"Rulman değiştirildi" → yerel geçmiş</text>
+  <path d="M1140,533 C1180,533 1180,201 1140,201" fill="none" stroke="#0D9488" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ok)"/>
+  <text x="1150" y="372" font-size="10" fill="#0D9488" transform="rotate(90 1150 372)" text-anchor="middle">etiketler öğrenmeye döner</text>
+
+  <text x="995" y="596" font-size="12" fill="#475569" text-anchor="middle">kendi Wi-Fi erişim noktasını yayar</text>
+  <text x="995" y="614" font-size="12" fill="#475569" text-anchor="middle">fabrika ağına ve internete bağlı DEĞİL</text>
+
+  <!-- PLC -->
+  <line x1="940" y1="700" x2="940" y2="664" stroke="#0284C7" stroke-width="2.5" marker-start="url(#okm)" marker-end="url(#okm)"/>
+  <rect x="830" y="704" width="220" height="48" rx="8" fill="#EFF6FF" stroke="#0284C7"/>
+  <text x="940" y="726" font-size="13" font-weight="600" fill="#0F2544" text-anchor="middle">Teknisyen telefonu</text>
+  <text x="940" y="743" font-size="11" fill="#475569" text-anchor="middle">tarayıcı · uyarı görme + veri girişi</text>
+  <rect x="1062" y="704" width="110" height="48" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-dasharray="4 3"/>
+  <text x="1117" y="724" font-size="11" fill="#94A3B8" text-anchor="middle">PLC / SCADA</text>
+  <text x="1117" y="740" font-size="10" fill="#94A3B8" text-anchor="middle">ileride, salt okunur</text>
+
+  <!-- LEJANT -->
+  <line x1="40" y1="772" x2="70" y2="772" stroke="#0284C7" stroke-width="2.5"/>
+  <text x="76" y="776" font-size="11" fill="#475569">veri akışı</text>
+  <line x1="150" y1="772" x2="180" y2="772" stroke="#0D9488" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="186" y="776" font-size="11" fill="#475569">model / ayar dönüşü</text>
+  <line x1="320" y1="772" x2="350" y2="772" stroke="#D97706" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="356" y="776" font-size="11" fill="#475569">bağımsız yerel uyarı</text>
+  <text x="560" y="776" font-size="11" fill="#475569">Cihaz beslemesi (ürün): panodaki 24 V DC kumanda beslemesi; ölçüm gerilimi ayrı yalıtımlı kanaldan.</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="600" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#0F2544">Bir Motorun Yaşam Döngüsü — Kurulumdan Erken Uyarıya</text>
+  <text x="40" y="68" font-size="14" fill="#475569">Simülatördeki 30 günlük hızlandırılmış bozulma senaryosunun şematik hâli. Süreler hedeftir; demoda ölçülen değer gösterilir.</text>
+
+  <!-- eksenler: x 100..1140 = gün 0..30 (34.67 px/gün), y 140..440 -->
+  <!-- bölge arka planları -->
+  <rect x="100" y="140" width="14" height="300" fill="#DBEAFE"/>
+  <rect x="114" y="140" width="471" height="300" fill="#EFF6FF"/>
+  <rect x="585" y="140" width="555" height="300" fill="#F8FAFC"/>
+  <text x="107" y="132" font-size="11" fill="#0284C7" text-anchor="middle">CORAL</text>
+  <text x="350" y="132" font-size="13" font-weight="600" fill="#0284C7" text-anchor="middle">Öğrenme bölgesi (gün 0–14)</text>
+  <text x="860" y="132" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">İzleme</text>
+
+  <!-- eşikler -->
+  <line x1="100" y1="330" x2="1140" y2="330" stroke="#D97706" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="1136" y="322" font-size="12" fill="#B45309" text-anchor="end">erken uyarı eşiği</text>
+  <line x1="100" y1="200" x2="1140" y2="200" stroke="#B91C1C" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="1136" y="192" font-size="12" fill="#B91C1C" text-anchor="end">kritik eşik</text>
+
+  <!-- skor eğrisi -->
+  <path d="M100,395 L130,402 L160,390 L190,404 L220,396 L250,399 L280,392 L310,405 L340,397 L370,401 L400,393 L430,403 L460,396 L490,400 L520,394 L550,402 L585,397
+           L620,399 L650,392 L680,396 L710,388 L740,384 L770,374 L800,362 L830,346 L860,326 L890,306 L920,284 L950,262 L980,240 L1010,218 L1040,198 L1070,178 L1100,160 L1130,148"
+        fill="none" stroke="#0F2544" stroke-width="2.5"/>
+  <text x="104" y="420" font-size="11" fill="#475569">anomali skoru (EWMA)</text>
+
+  <!-- olaylar -->
+  <line x1="585" y1="140" x2="585" y2="440" stroke="#64748B" stroke-width="1.2"/>
+  <circle cx="685" cy="395" r="6" fill="#D97706"/>
+  <line x1="685" y1="395" x2="685" y2="470" stroke="#D97706" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <circle cx="868" cy="321" r="7" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="868" y1="321" x2="868" y2="470" stroke="#D97706" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <circle cx="1043" cy="196" r="7" fill="#B91C1C" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="1043" y1="196" x2="1043" y2="470" stroke="#B91C1C" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+  <!-- x ekseni -->
+  <line x1="100" y1="440" x2="1140" y2="440" stroke="#334155" stroke-width="1.5"/>
+  <g font-size="11" fill="#475569" text-anchor="middle">
+    <text x="100" y="458">0</text><text x="273" y="458">5</text><text x="447" y="458">10</text>
+    <text x="620" y="458">15</text><text x="793" y="458">20</text><text x="967" y="458">25</text><text x="1140" y="458">30 gün</text>
+  </g>
+
+  <!-- olay etiketleri -->
+  <g font-size="12">
+    <text x="685" y="488" fill="#B45309" text-anchor="middle" font-weight="600">Arıza başlangıcı</text>
+    <text x="685" y="504" fill="#64748B" text-anchor="middle">(simülatörde gün 17)</text>
+    <text x="868" y="488" fill="#B45309" text-anchor="middle" font-weight="600">Erken uyarı</text>
+    <text x="868" y="504" fill="#64748B" text-anchor="middle">eşik aşımı + kalıcılık</text>
+    <text x="1043" y="488" fill="#B91C1C" text-anchor="middle" font-weight="600">Kritik</text>
+    <text x="1043" y="504" fill="#64748B" text-anchor="middle">uyarı lambası · bakım planı</text>
+  </g>
+  <line x1="868" y1="526" x2="1043" y2="526" stroke="#0D9488" stroke-width="2" marker-start="url(#ok)" marker-end="url(#ok)"/>
+  <text x="955" y="546" font-size="13" font-weight="700" fill="#0D9488" text-anchor="middle">erken uyarı süresi</text>
+  <text x="955" y="564" font-size="11" fill="#0D9488" text-anchor="middle">sahada hedef ≥ 2 hafta · bu şema hızlandırılmıştır</text>
+
+  <!-- alt açıklamalar -->
+  <g font-size="12" fill="#334155">
+    <rect x="40" y="474" width="340" height="104" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="54" y="496" font-weight="700" fill="#0284C7">Soğuk başlangıç (ilk saatler)</text>
+    <text x="54" y="516">Birkaç saatlik sağlam veriyle CORAL hizalaması:</text>
+    <text x="54" y="534">ilk sağlık kontrolü geçildiyse kaba skor.</text>
+    <text x="54" y="556" font-weight="700" fill="#0284C7">Öğrenme (7–14 gün)</text>
+    <text x="54" y="572">Her yük dilimi için motorun kendi sağlam imzası.</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statoris</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Statoris</h1>
+  <nav role="tablist" aria-label="Bölümler">
+    <button role="tab" data-tab="live">Canlı simülatör</button>
+    <button role="tab" data-tab="data">Gerçek açık veri</button>
+    <button role="tab" data-tab="edge">Uç cihaz (C)</button>
+    <button role="tab" data-tab="limits">TRL 3 kısıtları</button>
+  </nav>
+  <span id="net" role="status"></span>
+</header>
+<main>
+  <section id="live">
+    <p class="tag sim">[FİZİKSEL SİMÜLASYON — BORU HATTI GÖSTERİMİ] Altı sanal motor. Sağlam temel çizgi önceden öğrenildi. Saha başarımı değildir.</p>
+    <div class="cols">
+      <div id="fleet" class="fleet" aria-label="Motorlar"></div>
+      <div id="detail"></div>
+    </div>
+    <h2>Olaylar ve bakım kaydı</h2>
+    <div id="events"></div>
+  </section>
+  <section id="data"></section>
+  <section id="edge"></section>
+  <section id="limits"></section>
+</main>
+<footer>Statoris bir motor koruma cihazı değildir; mevcut korumaların yerine geçmez. Yalnız tavsiye verir, motoru durdurmaz.</footer>
+<script src="/static/charts.js"></script><script src="/static/app.js"></script>
+</body>
+</html>

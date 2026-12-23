@@ -1,0 +1,14 @@
+{
+  "id": "canakbasss/statoris-m0-dataset-inspect-partial",
+  "title": "statoris-m0-dataset-inspect-partial",
+  "code_file": "inspect_datasets.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

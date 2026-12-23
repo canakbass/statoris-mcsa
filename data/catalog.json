@@ -1,0 +1,4706 @@
+{
+ "generated": "2026-12-02T13:42:48Z + 2026-12-02T13:52:51Z + 2026-12-02T16:04:41Z",
+ "buckets": {
+  "0": "Sağlam (referans)",
+  "1": "1. Şebeke / Pano",
+  "2": "2. Proses / Yük",
+  "3": "3. Motor İçi (Rotor / Sargı)",
+  "4": "4. Mekanik / Aktarma"
+ },
+ "datasets": [
+  {
+   "id": "paderborn",
+   "label_tag": "[GERÇEK AÇIK VERİ SETİ]",
+   "name": "Paderborn University KAt Bearing DataCenter",
+   "source_url": "https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter/data-sets-and-download",
+   "access": "Kaggle mirror dippatel03/paderborn-db (resmî sunucu: groups.uni-paderborn.de/kat/BearingDataCenter/)",
+   "license": "Resmî sayfada açık lisans metni yok; atıf isteniyor (Lessmeier vd. 2016). Zenodo yansısı CC BY 4.0 yazıyor ama yükleyen yazar değil. Ticari kullanım öncesi KAt ile teyit edilmeli.",
+   "citation": "C. Lessmeier, J. K. Kimotho, D. Zimmer, W. Sextro, 'Condition Monitoring of Bearing Damage in Electromechanical Drive Systems by Using Motor Current Signals of Electric Motors: A Benchmark Data Set for Data-Driven Classification', PHM Society European Conf., 2016.",
+   "motor": "Inverterle sürülen sabit mıknatıslı senkron motor (PMSM), 425 W — ASENKRON DEĞİL (Lessmeier vd. 2016)",
+   "warnings": [
+    "Motor PMSM ve inverter beslemeli: temel frekans şebeke 50 Hz değil; asenkron motor bulguları (kayma, BRB yan bantları) bu setle doğrulanamaz.",
+    "Yalnız 2 faz akım var; gerilim kanalı yok → Clarke dönüşümü için ia+ib+ic=0 varsayımı gerekir.",
+    "Kaggle yansısında lisans alanı boş."
+   ],
+   "path": "/kaggle/input/datasets/dippatel03/paderborn-db",
+   "format": ".mat (MATLAB 5)",
+   "n_files": 2560,
+   "disk_bytes": 22367793448,
+   "bearing_codes": [
+    "K001",
+    "K002",
+    "K003",
+    "K004",
+    "K005",
+    "K006",
+    "KA01",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA15",
+    "KA16",
+    "KA22",
+    "KA30",
+    "KB23",
+    "KB24",
+    "KB27",
+    "KI01",
+    "KI03",
+    "KI04",
+    "KI05",
+    "KI07",
+    "KI08",
+    "KI14",
+    "KI16",
+    "KI17",
+    "KI18",
+    "KI21"
+   ],
+   "operating_conditions": [
+    "N09_M07_F10",
+    "N15_M01_F10",
+    "N15_M07_F04",
+    "N15_M07_F10"
+   ],
+   "labels": {
+    "K001": {
+     "kind": "sağlam",
+     "location": "—",
+     "bucket": 0,
+     "n_files": 80
+    },
+    "K002": {
+     "kind": "sağlam",
+     "location": "—",
+     "bucket": 0,
+     "n_files": 80
+    },
+    "K003": {
+     "kind": "sağlam",
+     "location": "—",
+     "bucket": 0,
+     "n_files": 80
+    },
+    "K004": {
+     "kind": "sağlam",
+     "location": "—",
+     "bucket": 0,
+     "n_files": 80
+    },
+    "K005": {
+     "kind": "sağlam",
+     "location": "—",
+     "bucket": 0,
+     "n_files": 80
+    },
+    "K006": {
+     "kind": "sağlam",
+     "location": "—",
+     "bucket": 0,
+     "n_files": 80
+    },
+    "KA01": {
+     "kind": "yapay hasar",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KA03": {
+     "kind": "yapay hasar",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KA04": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KA05": {
+     "kind": "yapay hasar",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KA06": {
+     "kind": "yapay hasar",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KA07": {
+     "kind": "yapay hasar",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KA08": {
+     "kind": "yapay hasar",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KA09": {
+     "kind": "yapay hasar",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KA15": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KA16": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KA22": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KA30": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "dış bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KB23": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "dış+iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KB24": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "dış+iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KB27": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "dış+iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KI01": {
+     "kind": "yapay hasar",
+     "location": "iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KI03": {
+     "kind": "yapay hasar",
+     "location": "iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KI04": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KI05": {
+     "kind": "yapay hasar",
+     "location": "iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KI07": {
+     "kind": "yapay hasar",
+     "location": "iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KI08": {
+     "kind": "yapay hasar",
+     "location": "iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KI14": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KI16": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KI17": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KI18": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    },
+    "KI21": {
+     "kind": "gerçek hasar (hızlandırılmış ömür)",
+     "location": "iç bilezik",
+     "bucket": 4,
+     "n_files": 80
+    }
+   },
+   "channels": {
+    "force": {
+     "n_samples": 16008,
+     "raster": "Mech_4kHz",
+     "fs_hz_from_4s": 4002.0
+    },
+    "phase_current_1": {
+     "n_samples": 256823,
+     "raster": "HostService",
+     "fs_hz_from_4s": 64205.8
+    },
+    "phase_current_2": {
+     "n_samples": 256823,
+     "raster": "HostService",
+     "fs_hz_from_4s": 64205.8
+    },
+    "speed": {
+     "n_samples": 16008,
+     "raster": "Mech_4kHz",
+     "fs_hz_from_4s": 4002.0
+    },
+    "temp_2_bearing_module": {
+     "n_samples": 5,
+     "raster": "Temp_1Hz",
+     "fs_hz_from_4s": 1.2
+    },
+    "torque": {
+     "n_samples": 16008,
+     "raster": "Mech_4kHz",
+     "fs_hz_from_4s": 4002.0
+    },
+    "vibration_1": {
+     "n_samples": 256823,
+     "raster": "HostService",
+     "fs_hz_from_4s": 64205.8
+    }
+   },
+   "physics_checks": [
+    {
+     "file": "N09_M07_F10_K001_1.mat",
+     "f0_hz": 60.17,
+     "angle_deg": -119.6,
+     "rms": {
+      "phase_current_1": 1.6566,
+      "phase_current_2": 1.6664
+     },
+     "speed_mean": 899.7,
+     "torque_mean": 1.2
+    },
+    {
+     "file": "N15_M01_F10_K001_1.mat",
+     "f0_hz": 100.0,
+     "angle_deg": -120.0,
+     "rms": {
+      "phase_current_1": 0.9212,
+      "phase_current_2": 0.927
+     },
+     "speed_mean": 1499.6,
+     "torque_mean": 0.638
+    },
+    {
+     "file": "N15_M07_F04_K001_1.mat",
+     "f0_hz": 101.01,
+     "angle_deg": -119.7,
+     "rms": {
+      "phase_current_1": 1.7589,
+      "phase_current_2": 1.7535
+     },
+     "speed_mean": 1499.6,
+     "torque_mean": 1.257
+    },
+    {
+     "file": "N15_M07_F10_K001_1.mat",
+     "f0_hz": 99.97,
+     "angle_deg": -120.0,
+     "rms": {
+      "phase_current_1": 1.7669,
+      "phase_current_2": 1.7658
+     },
+     "speed_mean": 1499.6,
+     "torque_mean": 1.262
+    },
+    {
+     "file": "N09_M07_F10_KA04_1.mat",
+     "f0_hz": 60.0,
+     "angle_deg": -119.7,
+     "rms": {
+      "phase_current_1": 1.6416,
+      "phase_current_2": 1.6545
+     },
+     "speed_mean": 899.6,
+     "torque_mean": 1.184
+    },
+    {
+     "file": "N15_M01_F10_KA04_1.mat",
+     "f0_hz": 100.08,
+     "angle_deg": -120.0,
+     "rms": {
+      "phase_current_1": 0.7695,
+      "phase_current_2": 0.7822
+     },
+     "speed_mean": 1499.7,
+     "torque_mean": 0.524
+    },
+    {
+     "file": "N15_M07_F04_KA04_1.mat",
+     "f0_hz": 100.16,
+     "angle_deg": -120.1,
+     "rms": {
+      "phase_current_1": 1.7305,
+      "phase_current_2": 1.7447
+     },
+     "speed_mean": 1499.6,
+     "torque_mean": 1.237
+    },
+    {
+     "file": "N15_M07_F10_KA04_1.mat",
+     "f0_hz": 99.98,
+     "angle_deg": -120.1,
+     "rms": {
+      "phase_current_1": 1.7275,
+      "phase_current_2": 1.7414
+     },
+     "speed_mean": 1499.8,
+     "torque_mean": 1.241
+    },
+    {
+     "file": "N09_M07_F10_KI04_1.mat",
+     "f0_hz": 59.98,
+     "angle_deg": -119.6,
+     "rms": {
+      "phase_current_1": 1.6739,
+      "phase_current_2": 1.6866
+     },
+     "speed_mean": 899.7,
+     "torque_mean": 1.212
+    },
+    {
+     "file": "N15_M01_F10_KI04_1.mat",
+     "f0_hz": 100.25,
+     "angle_deg": -120.1,
+     "rms": {
+      "phase_current_1": 0.898,
+      "phase_current_2": 0.9104
+     },
+     "speed_mean": 1499.9,
+     "torque_mean": 0.624
+    },
+    {
+     "file": "N15_M07_F04_KI04_1.mat",
+     "f0_hz": 99.98,
+     "angle_deg": -120.1,
+     "rms": {
+      "phase_current_1": 1.7967,
+      "phase_current_2": 1.8099
+     },
+     "speed_mean": 1499.8,
+     "torque_mean": 1.286
+    },
+    {
+     "file": "N15_M07_F10_KI04_1.mat",
+     "f0_hz": 99.99,
+     "angle_deg": -120.0,
+     "rms": {
+      "phase_current_1": 1.7839,
+      "phase_current_2": 1.8005
+     },
+     "speed_mean": 1499.6,
+     "torque_mean": 1.281
+    },
+    {
+     "file": "N09_M07_F10_KA01_1.mat",
+     "f0_hz": 60.01,
+     "angle_deg": -119.7,
+     "rms": {
+      "phase_current_1": 1.732,
+      "phase_current_2": 1.7416
+     },
+     "speed_mean": 899.7,
+     "torque_mean": 1.256
+    },
+    {
+     "file": "N15_M01_F10_KA01_1.mat",
+     "f0_hz": 99.98,
+     "angle_deg": -120.2,
+     "rms": {
+      "phase_current_1": 0.9406,
+      "phase_current_2": 0.9533
+     },
+     "speed_mean": 1499.7,
+     "torque_mean": 0.654
+    },
+    {
+     "file": "N15_M07_F04_KA01_1.mat",
+     "f0_hz": 100.0,
+     "angle_deg": -120.1,
+     "rms": {
+      "phase_current_1": 1.7961,
+      "phase_current_2": 1.8058
+     },
+     "speed_mean": 1499.5,
+     "torque_mean": 1.291
+    },
+    {
+     "file": "N15_M07_F10_KA01_1.mat",
+     "f0_hz": 99.98,
+     "angle_deg": -119.8,
+     "rms": {
+      "phase_current_1": 1.7995,
+      "phase_current_2": 1.8132
+     },
+     "speed_mean": 1499.6,
+     "torque_mean": 1.294
+    }
+   ],
+   "inspect_seconds": 7.4
+  },
+  {
+   "id": "kaist",
+   "label_tag": "[GERÇEK AÇIK VERİ SETİ]",
+   "name": "KAIST rotating machine — vibration, acoustic, temperature, motor current (varying load)",
+   "source_url": "https://data.mendeley.com/datasets/ztmf3m7h5x/3",
+   "access": "Kaggle birebir yansı antonionicassio3/kaist-rotating-machine-varying-load",
+   "license": "CC BY 4.0",
+   "citation": "W. Jung, S.-H. Yun, J. Bae, D. Lim, S.-H. Kim, Y.-H. Park, 'Vibration, acoustic, temperature, and motor current dataset of rotating machine under varying operating conditions for fault diagnosis', Data in Brief 48 (2023) 109049, doi:10.1016/j.dib.2023.109049",
+   "motor": "3 faz asenkron motor, 3010 rpm (README)",
+   "warnings": [
+    "Akım temel frekansı ~48.548 Hz: Kore şebekesi 60 Hz → motor muhtemelen VFD ile sürülüyor. README'deki 3010 rpm (fr=50.17 Hz) 2 kutuplu motor için bu beslemeyle tutarsız; Description_v1.pdf ile doğrulanmalı.",
+    "Bazı dosyalarda akım kanalları NaN içeriyor (bkz. physics_checks.nan_frac).",
+    "Gerilim kanalı yok (yalnız 3 faz akım + 2 termokupl)."
+   ],
+   "path": "/kaggle/input/datasets/antonionicassio3/kaist-rotating-machine-varying-load/current_temp",
+   "format": ".tdms (NI)",
+   "n_files": 45,
+   "disk_bytes": 4390573181,
+   "labels": {
+    "BPFI": {
+     "bucket": 4,
+     "loads_Nm": [
+      "0",
+      "2",
+      "4"
+     ],
+     "severities": [
+      "03",
+      "10",
+      "30"
+     ],
+     "n_files": 9
+    },
+    "BPFO": {
+     "bucket": 4,
+     "loads_Nm": [
+      "0",
+      "2",
+      "4"
+     ],
+     "severities": [
+      "03",
+      "10",
+      "30"
+     ],
+     "n_files": 9
+    },
+    "Misalign": {
+     "bucket": 4,
+     "loads_Nm": [
+      "0",
+      "2",
+      "4"
+     ],
+     "severities": [
+      "01",
+      "03",
+      "05"
+     ],
+     "n_files": 9
+    },
+    "Normal": {
+     "bucket": 0,
+     "loads_Nm": [
+      "0",
+      "2",
+      "4"
+     ],
+     "severities": [],
+     "n_files": 3
+    },
+    "Unbalance": {
+     "bucket": 4,
+     "loads_Nm": [
+      "0",
+      "2",
+      "4"
+     ],
+     "severities": [
+      "0583mg",
+      "1169mg",
+      "1751mg",
+      "2239mg",
+      "3318mg"
+     ],
+     "n_files": 15
+    }
+   },
+   "channels": {
+    "Log/cDAQ9185-1F486B5Mod1/ai0": {
+     "n_samples": 1536492,
+     "wf_increment": 3.905e-05,
+     "fs_hz": 25608.195,
+     "unit": "°C"
+    },
+    "Log/cDAQ9185-1F486B5Mod1/ai1": {
+     "n_samples": 1536492,
+     "wf_increment": 3.905e-05,
+     "fs_hz": 25608.195,
+     "unit": "°C"
+    },
+    "Log/cDAQ9185-1F486B5Mod2/ai0": {
+     "n_samples": 1536492,
+     "wf_increment": 3.905e-05,
+     "fs_hz": 25608.195,
+     "unit": "A"
+    },
+    "Log/cDAQ9185-1F486B5Mod2/ai2": {
+     "n_samples": 1536492,
+     "wf_increment": 3.905e-05,
+     "fs_hz": 25608.195,
+     "unit": "A"
+    },
+    "Log/cDAQ9185-1F486B5Mod2/ai3": {
+     "n_samples": 1536492,
+     "wf_increment": 3.905e-05,
+     "fs_hz": 25608.195,
+     "unit": "A"
+    }
+   },
+   "physics_checks": [
+    {
+     "file": "0Nm_BPFI_03",
+     "fs_hz": 25608.195,
+     "n_read": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 256081
+     },
+     "nan_frac": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 0.0
+     },
+     "rms": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 2.3151,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 2.3144,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 1.8081
+     },
+     "top_peaks_first": [
+      [
+       48.5002,
+       1.0
+      ],
+      [
+       24.3001,
+       0.015
+      ],
+      [
+       72.8003,
+       0.014
+      ],
+      [
+       242.701,
+       0.01
+      ],
+      [
+       145.601,
+       0.008
+      ],
+      [
+       5.50002,
+       0.008
+      ]
+     ],
+     "f0_hz": 48.548,
+     "amp": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 3.2607,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 3.2602,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 2.546
+     },
+     "angle_deg_rel_first": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": -0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 119.4,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": -119.3
+     },
+     "seq_ratio_neg_over_pos": 13.1661,
+     "sequence": "acb",
+     "unbalance_pct": 7.595
+    },
+    {
+     "file": "0Nm_Normal",
+     "fs_hz": 25608.195,
+     "n_read": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 256081
+     },
+     "nan_frac": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 0.0
+     },
+     "rms": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 2.2004,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 2.1741,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 1.7214
+     },
+     "top_peaks_first": [
+      [
+       48.5002,
+       1.0
+      ],
+      [
+       72.7003,
+       0.011
+      ],
+      [
+       24.3001,
+       0.01
+      ],
+      [
+       242.501,
+       0.009
+      ],
+      [
+       5.40002,
+       0.008
+      ],
+      [
+       145.501,
+       0.007
+      ]
+     ],
+     "f0_hz": 48.497,
+     "amp": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 3.1011,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 3.0641,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 2.4258
+     },
+     "angle_deg_rel_first": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": -0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 119.6,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": -119.2
+     },
+     "seq_ratio_neg_over_pos": 13.4882,
+     "sequence": "acb",
+     "unbalance_pct": 7.414
+    },
+    {
+     "file": "2Nm_BPFO_30",
+     "fs_hz": 25608.195,
+     "n_read": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 0,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 0
+     },
+     "nan_frac": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": "kanal boş",
+      "Log/cDAQ9185-1F486B5Mod2/ai3": "kanal boş"
+     },
+     "rms": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 2.4287,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": NaN,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": NaN
+     },
+     "top_peaks_first": [
+      [
+       48.6002,
+       1.0
+      ],
+      [
+       24.4001,
+       0.03
+      ],
+      [
+       72.9003,
+       0.029
+      ],
+      [
+       22.5001,
+       0.012
+      ],
+      [
+       243.201,
+       0.012
+      ],
+      [
+       311.501,
+       0.01
+      ]
+     ],
+     "note": "boş/NaN akım kanalı var; 3 faz kontrolü atlandı"
+    },
+    {
+     "file": "2Nm_Misalign_05",
+     "fs_hz": 25608.195,
+     "n_read": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 256081
+     },
+     "nan_frac": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 0.0
+     },
+     "rms": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 2.4336,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 2.4246,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 1.8992
+     },
+     "top_peaks_first": [
+      [
+       48.6002,
+       1.0
+      ],
+      [
+       24.4001,
+       0.022
+      ],
+      [
+       72.9003,
+       0.019
+      ],
+      [
+       243.201,
+       0.012
+      ],
+      [
+       145.901,
+       0.01
+      ],
+      [
+       311.401,
+       0.008
+      ]
+     ],
+     "f0_hz": 48.639,
+     "amp": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 3.4261,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 3.4138,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 2.6727
+     },
+     "angle_deg_rel_first": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": -0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 119.4,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": -119.5
+     },
+     "seq_ratio_neg_over_pos": 13.3122,
+     "sequence": "acb",
+     "unbalance_pct": 7.512
+    },
+    {
+     "file": "2Nm_Normal",
+     "fs_hz": 25608.195,
+     "n_read": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 256081
+     },
+     "nan_frac": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 0.0
+     },
+     "rms": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 2.3509,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 2.3393,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 1.834
+     },
+     "top_peaks_first": [
+      [
+       48.5002,
+       1.0
+      ],
+      [
+       24.3001,
+       0.021
+      ],
+      [
+       72.7003,
+       0.02
+      ],
+      [
+       242.501,
+       0.011
+      ],
+      [
+       145.501,
+       0.009
+      ],
+      [
+       5.40002,
+       0.008
+      ]
+     ],
+     "f0_hz": 48.497,
+     "amp": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 3.3105,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 3.2947,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 2.5817
+     },
+     "angle_deg_rel_first": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": -0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 119.4,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": -119.5
+     },
+     "seq_ratio_neg_over_pos": 13.3202,
+     "sequence": "acb",
+     "unbalance_pct": 7.507
+    },
+    {
+     "file": "4Nm_BPFI_30",
+     "fs_hz": 25608.195,
+     "n_read": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 256081
+     },
+     "nan_frac": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 0.0
+     },
+     "rms": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 2.7477,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 2.7368,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 2.1443
+     },
+     "top_peaks_first": [
+      [
+       48.8002,
+       1.0
+      ],
+      [
+       24.6001,
+       0.019
+      ],
+      [
+       73.0003,
+       0.017
+      ],
+      [
+       244.001,
+       0.014
+      ],
+      [
+       311.301,
+       0.014
+      ],
+      [
+       629.602,
+       0.012
+      ]
+     ],
+     "f0_hz": 48.797,
+     "amp": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 3.8673,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 3.8533,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 3.0165
+     },
+     "angle_deg_rel_first": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 119.2,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": -119.6
+     },
+     "seq_ratio_neg_over_pos": 13.4274,
+     "sequence": "acb",
+     "unbalance_pct": 7.447
+    },
+    {
+     "file": "4Nm_Normal",
+     "fs_hz": 25608.195,
+     "n_read": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 256081,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 256081
+     },
+     "nan_frac": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 0.0
+     },
+     "rms": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 2.71,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 2.6925,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 2.1098
+     },
+     "top_peaks_first": [
+      [
+       48.5002,
+       1.0
+      ],
+      [
+       24.4001,
+       0.018
+      ],
+      [
+       72.6003,
+       0.018
+      ],
+      [
+       311.401,
+       0.014
+      ],
+      [
+       242.501,
+       0.014
+      ],
+      [
+       625.802,
+       0.012
+      ]
+     ],
+     "f0_hz": 48.497,
+     "amp": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": 3.8149,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 3.7909,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": 2.9682
+     },
+     "angle_deg_rel_first": {
+      "Log/cDAQ9185-1F486B5Mod2/ai0": -0.0,
+      "Log/cDAQ9185-1F486B5Mod2/ai2": 119.2,
+      "Log/cDAQ9185-1F486B5Mod2/ai3": -119.6
+     },
+     "seq_ratio_neg_over_pos": 13.3561,
+     "sequence": "acb",
+     "unbalance_pct": 7.487
+    }
+   ],
+   "current_channel_lengths": {
+    "0Nm_BPFI_03": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai3": 1536492
+    },
+    "0Nm_BPFI_10": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai3": 1536492
+    },
+    "0Nm_BPFI_30": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai3": 1536492
+    },
+    "0Nm_BPFO_03": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 0,
+     "cDAQ9185-1F486B5Mod2/ai3": 0
+    },
+    "0Nm_BPFO_10": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 0,
+     "cDAQ9185-1F486B5Mod2/ai3": 0
+    },
+    "0Nm_BPFO_30": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 0,
+     "cDAQ9185-1F486B5Mod2/ai3": 0
+    },
+    "0Nm_Misalign_01": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "0Nm_Misalign_03": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "0Nm_Misalign_05": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "0Nm_Normal": {
+     "cDAQ9185-1F486B5Mod2/ai0": 7682458,
+     "cDAQ9185-1F486B5Mod2/ai2": 7682458,
+     "cDAQ9185-1F486B5Mod2/ai3": 7682458
+    },
+    "0Nm_Unbalance_0583mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "0Nm_Unbalance_1169mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "0Nm_Unbalance_1751mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "0Nm_Unbalance_2239mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "0Nm_Unbalance_3318mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "2Nm_BPFI_03": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai3": 1536492
+    },
+    "2Nm_BPFI_10": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai3": 1536492
+    },
+    "2Nm_BPFI_30": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai3": 1536492
+    },
+    "2Nm_BPFO_03": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 0,
+     "cDAQ9185-1F486B5Mod2/ai3": 0
+    },
+    "2Nm_BPFO_10": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 0,
+     "cDAQ9185-1F486B5Mod2/ai3": 0
+    },
+    "2Nm_BPFO_30": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 0,
+     "cDAQ9185-1F486B5Mod2/ai3": 0
+    },
+    "2Nm_Misalign_01": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "2Nm_Misalign_03": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "2Nm_Misalign_05": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "2Nm_Normal": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "2Nm_Unbalance_0583mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "2Nm_Unbalance_1169mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "2Nm_Unbalance_1751mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "2Nm_Unbalance_2239mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "2Nm_Unbalance_3318mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "4Nm_BPFI_03": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai3": 1536492
+    },
+    "4Nm_BPFI_10": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai3": 1536492
+    },
+    "4Nm_BPFI_30": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai3": 1536492
+    },
+    "4Nm_BPFO_03": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 0,
+     "cDAQ9185-1F486B5Mod2/ai3": 0
+    },
+    "4Nm_BPFO_10": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 0,
+     "cDAQ9185-1F486B5Mod2/ai3": 0
+    },
+    "4Nm_BPFO_30": {
+     "cDAQ9185-1F486B5Mod2/ai0": 1536492,
+     "cDAQ9185-1F486B5Mod2/ai2": 0,
+     "cDAQ9185-1F486B5Mod2/ai3": 0
+    },
+    "4Nm_Misalign_01": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "4Nm_Misalign_03": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "4Nm_Misalign_05": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "4Nm_Normal": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "4Nm_Unbalance_0583mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "4Nm_Unbalance_1169mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "4Nm_Unbalance_1751mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "4Nm_Unbalance_2239mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    },
+    "4Nm_Unbalance_3318mg": {
+     "cDAQ9185-1F486B5Mod2/ai0": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai2": 3072983,
+     "cDAQ9185-1F486B5Mod2/ai3": 3072983
+    }
+   },
+   "files_with_missing_current": [
+    "0Nm_BPFO_03",
+    "0Nm_BPFO_10",
+    "0Nm_BPFO_30",
+    "2Nm_BPFO_03",
+    "2Nm_BPFO_10",
+    "2Nm_BPFO_30",
+    "4Nm_BPFO_03",
+    "4Nm_BPFO_10",
+    "4Nm_BPFO_30"
+   ],
+   "inspect_seconds": 41.8
+  },
+  {
+   "id": "mit_itsc",
+   "label_tag": "[GERÇEK AÇIK VERİ SETİ]",
+   "name": "Inter-turn short-circuit in induction motor: flux and current signals (MIT)",
+   "source_url": "https://www.kaggle.com/datasets/rebecacunha/mit-short-circuit-flux-and-current-signals",
+   "access": "Kaggle",
+   "license": "Kaggle'da lisans alanı boş — belirsiz",
+   "citation": "Kaggle kullanıcısı rebecacunha (2021); ilişkili yayın Kaggle sayfasında belirtilmemiş",
+   "motor": "Asenkron (başlıktan; 'MIT' = Motor de Indução Trifásico olabilir — doğrulanmadı)",
+   "warnings": [
+    "Dosya adı alanlarının anlamı (A: kısa devre seviyesi?, B: besleme frekansı?, C: yük %?) belgelenmemiş — kestirim, yayınla doğrulanmalı.",
+    "CH1–CH4 hangi sensör (akım / akı) belgelenmemiş; 'most_3phase_like_trio' ve polarite faz açısı/genlik dengesinden yapılan KESTİRİMDİR, yayınla doğrulanmalı."
+   ],
+   "path": "/kaggle/input/datasets/rebecacunha/mit-short-circuit-flux-and-current-signals/Renomeado",
+   "n_files": 2617,
+   "disk_bytes": 8674006413,
+   "format": "Tektronix MSO4034B osiloskop CSV (4 kanal)",
+   "filename_fields": {
+    "pattern": "<A>_c<sayaç>c<B>c<C>.csv",
+    "A_values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "B_values": [
+     "30",
+     "35",
+     "40",
+     "45",
+     "50",
+     "55",
+     "60"
+    ],
+    "C_values": [
+     "000",
+     "050",
+     "100"
+    ],
+    "counts": {
+     "A=0,B=30,C=000": 16,
+     "A=0,B=30,C=050": 16,
+     "A=0,B=30,C=100": 18,
+     "A=0,B=35,C=000": 15,
+     "A=0,B=35,C=050": 16,
+     "A=0,B=35,C=100": 17,
+     "A=0,B=40,C=000": 17,
+     "A=0,B=40,C=050": 16,
+     "A=0,B=40,C=100": 22,
+     "A=0,B=45,C=000": 16,
+     "A=0,B=45,C=050": 17,
+     "A=0,B=45,C=100": 17,
+     "A=0,B=50,C=000": 17,
+     "A=0,B=50,C=050": 17,
+     "A=0,B=50,C=100": 17,
+     "A=0,B=55,C=000": 17,
+     "A=0,B=55,C=050": 16,
+     "A=0,B=55,C=100": 18,
+     "A=0,B=60,C=000": 17,
+     "A=0,B=60,C=050": 15,
+     "A=0,B=60,C=100": 16,
+     "A=1,B=30,C=000": 21,
+     "A=1,B=30,C=050": 17,
+     "A=1,B=30,C=100": 17,
+     "A=1,B=35,C=000": 16,
+     "A=1,B=35,C=050": 19,
+     "A=1,B=35,C=100": 18,
+     "A=1,B=40,C=000": 23,
+     "A=1,B=40,C=050": 17,
+     "A=1,B=40,C=100": 17,
+     "A=1,B=45,C=000": 16,
+     "A=1,B=45,C=050": 16,
+     "A=1,B=45,C=100": 17,
+     "A=1,B=50,C=000": 16,
+     "A=1,B=50,C=050": 17,
+     "A=1,B=50,C=100": 16,
+     "A=1,B=55,C=000": 19,
+     "A=1,B=55,C=050": 16,
+     "A=1,B=55,C=100": 31,
+     "A=1,B=60,C=000": 20,
+     "A=1,B=60,C=050": 17,
+     "A=1,B=60,C=100": 16,
+     "A=2,B=30,C=000": 17,
+     "A=2,B=30,C=050": 19,
+     "A=2,B=30,C=100": 17,
+     "A=2,B=35,C=000": 17,
+     "A=2,B=35,C=050": 28,
+     "A=2,B=35,C=100": 19,
+     "A=2,B=40,C=000": 20,
+     "A=2,B=40,C=050": 19,
+     "A=2,B=40,C=100": 16,
+     "A=2,B=45,C=000": 18,
+     "A=2,B=45,C=050": 17,
+     "A=2,B=45,C=100": 16,
+     "A=2,B=50,C=000": 18,
+     "A=2,B=50,C=050": 17,
+     "A=2,B=50,C=100": 20,
+     "A=2,B=55,C=000": 16,
+     "A=2,B=55,C=050": 17,
+     "A=2,B=55,C=100": 16,
+     "A=2,B=60,C=000": 20,
+     "A=2,B=60,C=050": 16,
+     "A=2,B=60,C=100": 16,
+     "A=3,B=30,C=000": 20,
+     "A=3,B=30,C=050": 17,
+     "A=3,B=30,C=100": 15,
+     "A=3,B=35,C=000": 19,
+     "A=3,B=35,C=050": 21,
+     "A=3,B=35,C=100": 16,
+     "A=3,B=40,C=000": 19,
+     "A=3,B=40,C=050": 21,
+     "A=3,B=40,C=100": 19,
+     "A=3,B=45,C=000": 18,
+     "A=3,B=45,C=050": 21,
+     "A=3,B=45,C=100": 18,
+     "A=3,B=50,C=000": 16,
+     "A=3,B=50,C=050": 16,
+     "A=3,B=50,C=100": 17,
+     "A=3,B=55,C=000": 18,
+     "A=3,B=55,C=050": 29,
+     "A=3,B=55,C=100": 19,
+     "A=3,B=60,C=000": 16,
+     "A=3,B=60,C=050": 16,
+     "A=3,B=60,C=100": 16,
+     "A=4,B=30,C=000": 17,
+     "A=4,B=30,C=050": 17,
+     "A=4,B=30,C=100": 17,
+     "A=4,B=35,C=000": 16,
+     "A=4,B=35,C=050": 18,
+     "A=4,B=35,C=100": 20,
+     "A=4,B=40,C=000": 19,
+     "A=4,B=40,C=050": 16,
+     "A=4,B=40,C=100": 16,
+     "A=4,B=45,C=000": 19,
+     "A=4,B=45,C=050": 19,
+     "A=4,B=45,C=100": 17,
+     "A=4,B=50,C=000": 20,
+     "A=4,B=50,C=050": 21,
+     "A=4,B=50,C=100": 18,
+     "A=4,B=55,C=000": 18,
+     "A=4,B=55,C=050": 16,
+     "A=4,B=55,C=100": 18,
+     "A=4,B=60,C=000": 18,
+     "A=4,B=60,C=050": 19,
+     "A=4,B=60,C=100": 18,
+     "A=5,B=30,C=000": 16,
+     "A=5,B=30,C=050": 18,
+     "A=5,B=30,C=100": 18,
+     "A=5,B=35,C=000": 19,
+     "A=5,B=35,C=050": 17,
+     "A=5,B=35,C=100": 18,
+     "A=5,B=40,C=000": 21,
+     "A=5,B=40,C=050": 16,
+     "A=5,B=40,C=100": 17,
+     "A=5,B=45,C=000": 17,
+     "A=5,B=45,C=050": 17,
+     "A=5,B=45,C=100": 18,
+     "A=5,B=50,C=000": 17,
+     "A=5,B=50,C=050": 17,
+     "A=5,B=50,C=100": 17,
+     "A=5,B=55,C=000": 16,
+     "A=5,B=55,C=050": 18,
+     "A=5,B=55,C=100": 24,
+     "A=5,B=60,C=000": 22,
+     "A=5,B=60,C=050": 16,
+     "A=5,B=60,C=100": 16,
+     "A=6,B=30,C=000": 16,
+     "A=6,B=30,C=050": 16,
+     "A=6,B=30,C=100": 17,
+     "A=6,B=35,C=000": 17,
+     "A=6,B=35,C=050": 18,
+     "A=6,B=35,C=100": 16,
+     "A=6,B=40,C=000": 16,
+     "A=6,B=40,C=050": 16,
+     "A=6,B=40,C=100": 16,
+     "A=6,B=45,C=000": 16,
+     "A=6,B=45,C=050": 16,
+     "A=6,B=45,C=100": 17,
+     "A=6,B=50,C=000": 16,
+     "A=6,B=50,C=050": 17,
+     "A=6,B=50,C=100": 16,
+     "A=6,B=55,C=000": 20,
+     "A=6,B=55,C=050": 22,
+     "A=6,B=55,C=100": 16,
+     "A=6,B=60,C=000": 25,
+     "A=6,B=60,C=050": 19,
+     "A=6,B=60,C=100": 16
+    }
+   },
+   "channels": {
+    "CH1": {
+     "fs_hz": 10000.0,
+     "unit": "V",
+     "n_samples": 100000
+    },
+    "CH2": {
+     "fs_hz": 10000.0,
+     "unit": "V",
+     "n_samples": 100000
+    },
+    "CH3": {
+     "fs_hz": 10000.0,
+     "unit": "V",
+     "n_samples": 100000
+    },
+    "CH4": {
+     "fs_hz": 10000.0,
+     "unit": "V",
+     "n_samples": 100000
+    }
+   },
+   "physics_checks": [
+    {
+     "file": "0_c2264c30c100.csv",
+     "fs_hz": 10000.0,
+     "n_samples": 100000,
+     "per_channel": {
+      "CH1": {
+       "f0_hz": 90.0,
+       "top_peaks": [
+        [
+         90.0,
+         1.0
+        ],
+        [
+         30.0,
+         0.427
+        ],
+        [
+         270.0,
+         0.214
+        ],
+        [
+         564.3,
+         0.209
+        ]
+       ]
+      },
+      "CH2": {
+       "f0_hz": 30.0,
+       "top_peaks": [
+        [
+         30.0,
+         1.0
+        ],
+        [
+         150.0,
+         0.027
+        ],
+        [
+         90.0,
+         0.02
+        ],
+        [
+         210.0,
+         0.014
+        ]
+       ]
+      },
+      "CH3": {
+       "f0_hz": 30.0,
+       "top_peaks": [
+        [
+         30.0,
+         1.0
+        ],
+        [
+         90.0,
+         0.018
+        ],
+        [
+         150.0,
+         0.018
+        ],
+        [
+         210.0,
+         0.016
+        ]
+       ]
+      },
+      "CH4": {
+       "f0_hz": 30.0,
+       "top_peaks": [
+        [
+         30.0,
+         1.0
+        ],
+        [
+         150.0,
+         0.038
+        ],
+        [
+         210.0,
+         0.017
+        ],
+        [
+         16.5,
+         0.011
+        ]
+       ]
+      }
+     },
+     "dc": {
+      "CH1": 1.6249,
+      "CH2": 1.688,
+      "CH3": 1.6823,
+      "CH4": 1.6755
+     },
+     "most_3phase_like_trio": {
+      "channels": [
+       "CH2",
+       "CH3",
+       "CH4"
+      ],
+      "f0_hz": 30.0,
+      "polarity": [
+       1,
+       -1,
+       -1
+      ],
+      "score_angle_plus_amp_cv": 0.0242,
+      "angles_deg_after_polarity": {
+       "CH2": -0.0,
+       "CH3": -121.9,
+       "CH4": 120.3
+      }
+     }
+    },
+    {
+     "file": "1_c0000c30c100.csv",
+     "fs_hz": 10000.0,
+     "n_samples": 100000,
+     "per_channel": {
+      "CH1": {
+       "f0_hz": 90.0,
+       "top_peaks": [
+        [
+         90.0,
+         1.0
+        ],
+        [
+         30.0,
+         0.319
+        ],
+        [
+         79.6,
+         0.235
+        ],
+        [
+         270.0,
+         0.186
+        ]
+       ]
+      },
+      "CH2": {
+       "f0_hz": 30.0,
+       "top_peaks": [
+        [
+         30.0,
+         1.0
+        ],
+        [
+         150.0,
+         0.036
+        ],
+        [
+         210.0,
+         0.017
+        ],
+        [
+         90.0,
+         0.015
+        ]
+       ]
+      },
+      "CH3": {
+       "f0_hz": 30.0,
+       "top_peaks": [
+        [
+         30.0,
+         1.0
+        ],
+        [
+         150.0,
+         0.023
+        ],
+        [
+         90.0,
+         0.016
+        ],
+        [
+         210.0,
+         0.014
+        ]
+       ]
+      },
+      "CH4": {
+       "f0_hz": 30.0,
+       "top_peaks": [
+        [
+         30.0,
+         1.0
+        ],
+        [
+         150.0,
+         0.024
+        ],
+        [
+         210.0,
+         0.014
+        ],
+        [
+         90.0,
+         0.014
+        ]
+       ]
+      }
+     },
+     "dc": {
+      "CH1": 1.6188,
+      "CH2": 1.6699,
+      "CH3": 1.6638,
+      "CH4": 1.6579
+     },
+     "most_3phase_like_trio": {
+      "channels": [
+       "CH2",
+       "CH3",
+       "CH4"
+      ],
+      "f0_hz": 30.0,
+      "polarity": [
+       1,
+       1,
+       1
+      ],
+      "score_angle_plus_amp_cv": 0.01,
+      "angles_deg_after_polarity": {
+       "CH2": -0.0,
+       "CH3": -121.0,
+       "CH4": 120.1
+      }
+     }
+    },
+    {
+     "file": "1_c0001c30c100.csv",
+     "fs_hz": 10000.0,
+     "n_samples": 100000,
+     "per_channel": {
+      "CH1": {
+       "f0_hz": 90.0,
+       "top_peaks": [
+        [
+         90.0,
+         1.0
+        ],
+        [
+         30.0,
+         0.308
+        ],
+        [
+         79.6,
+         0.217
+        ],
+        [
+         270.0,
+         0.188
+        ]
+       ]
+      },
+      "CH2": {
+       "f0_hz": 30.0,
+       "top_peaks": [
+        [
+         30.0,
+         1.0
+        ],
+        [
+         150.0,
+         0.034
+        ],
+        [
+         210.0,
+         0.016
+        ],
+        [
+         89.9,
+         0.014
+        ]
+       ]
+      },
+      "CH3": {
+       "f0_hz": 30.0,
+       "top_peaks": [
+        [
+         30.0,
+         1.0
+        ],
+        [
+         150.0,
+         0.029
+        ],
+        [
+         89.9,
+         0.015
+        ],
+        [
+         210.0,
+         0.013
+        ]
+       ]
+      },
+      "CH4": {
+       "f0_hz": 30.0,
+       "top_peaks": [
+        [
+         30.0,
+         1.0
+        ],
+        [
+         150.0,
+         0.019
+        ],
+        [
+         210.0,
+         0.016
+        ],
+        [
+         90.0,
+         0.016
+        ]
+       ]
+      }
+     },
+     "dc": {
+      "CH1": 1.6196,
+      "CH2": 1.6687,
+      "CH3": 1.6624,
+      "CH4": 1.6557
+     },
+     "most_3phase_like_trio": {
+      "channels": [
+       "CH2",
+       "CH3",
+       "CH4"
+      ],
+      "f0_hz": 30.0,
+      "polarity": [
+       1,
+       1,
+       1
+      ],
+      "score_angle_plus_amp_cv": 0.0098,
+      "angles_deg_after_polarity": {
+       "CH2": -0.0,
+       "CH3": -120.9,
+       "CH4": 120.1
+      }
+     }
+    }
+   ],
+   "inspect_seconds": 4.7
+  },
+  {
+   "id": "wang_brb",
+   "label_tag": "[GERÇEK AÇIK VERİ SETİ]",
+   "name": "Motor Current for Broken Rotor Bar Detection (Wang Tianyi)",
+   "source_url": "https://zenodo.org/records/14744209",
+   "access": "Zenodo doğrudan indirme",
+   "license": "CC BY 4.0",
+   "citation": "Wang Tianyi, 'Motor Current for Broken Rotor Bar Detection', Zenodo, doi:10.5281/zenodo.14744209",
+   "motor": "Belgelenmemiş (kırık rotor çubuğu → asenkron motor olduğu çıkarımı)",
+   "warnings": [
+    "4 dosyada gerilim ve akım faz sırası farklı (ör. motor current data/Normal/torque10_0.csv): gerilim kanal ataması tutarsız; güç/tork hesabından önce düzeltilmeli. Etiketli haliyle güç faktörü: pf_as_labelled.",
+    "Örnekleme hızı ve şebeke frekansı belgelenmemiş: yalnız oranları (devir/örnek) ölçülebilir; fs_if_50Hz / fs_if_60Hz iki hipotezdir.",
+    "Akım/gerilim birimleri ve sensör kazançları belgelenmemiş (gerilim ~2.4 V DC ofset → ADC çıkışı olabilir).",
+    "'torque10..40' yük seviyesi birimi belgelenmemiş.",
+    "Kayıtta açıklama/yayın yok; motor gücü, kutup sayısı, çubuk sayısı bilinmiyor."
+   ],
+   "format": "CSV (zip içinde)",
+   "n_files": 20,
+   "disk_bytes": 321975870,
+   "uncompressed_bytes": 1215905594,
+   "channels": [
+    "Ia",
+    "Ib",
+    "Ic",
+    "Va",
+    "Vb",
+    "Vc"
+   ],
+   "labels": {
+    "Normal": {
+     "broken_bars": 0,
+     "bucket": 0,
+     "files": [
+      "torque10_0.csv",
+      "torque20_0.csv",
+      "torque30_0.csv",
+      "torque40_0.csv"
+     ]
+    },
+    "r1b": {
+     "broken_bars": 1,
+     "bucket": 3,
+     "files": [
+      "torque10_0.csv",
+      "torque20_0.csv",
+      "torque30_0.csv",
+      "torque40_0.csv"
+     ]
+    },
+    "r2b": {
+     "broken_bars": 2,
+     "bucket": 3,
+     "files": [
+      "torque10_0.csv",
+      "torque20_0.csv",
+      "torque30_0.csv",
+      "torque40_0.csv"
+     ]
+    },
+    "r3b": {
+     "broken_bars": 3,
+     "bucket": 3,
+     "files": [
+      "torque10_0.csv",
+      "torque20_0.csv",
+      "torque30_0.csv",
+      "torque40_0.csv"
+     ]
+    },
+    "r4b": {
+     "broken_bars": 4,
+     "bucket": 3,
+     "files": [
+      "torque10_0.csv",
+      "torque20_0.csv",
+      "torque30_0.csv",
+      "torque40_0.csv"
+     ]
+    }
+   },
+   "physics_checks": [
+    {
+     "file": "motor current data/Normal/torque10_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 9.76,
+     "f0_cycles_per_sample": 0.00119985,
+     "fs_if_50Hz": 41672.0,
+     "fs_if_60Hz": 50006.4,
+     "dc_offset": {
+      "Ia": 0.0031,
+      "Ib": 0.0023,
+      "Ic": 0.0003,
+      "Va": 0.001,
+      "Vb": 0.0221,
+      "Vc": -0.0103
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.5199,
+       "Ib": 1.5227,
+       "Ic": 1.6035
+      },
+      "angle_deg_rel_first": {
+       "Ia": -0.0,
+       "Ib": 123.2,
+       "Ic": -114.3
+      },
+      "seq_ratio_neg_over_pos": 39.4591,
+      "sequence": "acb",
+      "unbalance_pct": 2.534
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 179.0,
+       "Vb": 178.41,
+       "Vc": 177.29
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": -120.2,
+       "Vc": 119.9
+      },
+      "seq_ratio_neg_over_pos": 0.004,
+      "sequence": "abc",
+      "unbalance_pct": 0.401
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.108
+      ],
+      [
+       0.006,
+       0.043
+      ],
+      [
+       0.0083996,
+       0.038
+      ],
+      [
+       0.00179421,
+       0.023
+      ],
+      [
+       0.000605395,
+       0.021
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.0831,
+      "Ib": 1.0863,
+      "Ic": 1.1394
+     },
+     "voltage_rms": {
+      "Va": 126.6311,
+      "Vb": 126.2227,
+      "Vc": 125.4233
+     },
+     "pf_as_labelled": 0.013,
+     "seq_match_V_I": false
+    },
+    {
+     "file": "motor current data/Normal/torque20_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 8.69,
+     "f0_cycles_per_sample": 0.00119991,
+     "fs_if_50Hz": 41669.6,
+     "fs_if_60Hz": 50003.6,
+     "dc_offset": {
+      "Ia": 0.0019,
+      "Ib": 0.0023,
+      "Ic": 0.0018,
+      "Va": -0.0057,
+      "Vb": 0.008,
+      "Vc": -0.0037
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.7123,
+       "Ib": 1.708,
+       "Ic": 1.8121
+      },
+      "angle_deg_rel_first": {
+       "Ia": -0.0,
+       "Ib": 121.2,
+       "Ic": -116.9
+      },
+      "seq_ratio_neg_over_pos": 50.7011,
+      "sequence": "acb",
+      "unbalance_pct": 1.972
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 179.0,
+       "Vb": 178.33,
+       "Vc": 177.76
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": -120.1,
+       "Vc": 120.0
+      },
+      "seq_ratio_neg_over_pos": 0.0024,
+      "sequence": "abc",
+      "unbalance_pct": 0.243
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.091
+      ],
+      [
+       0.0083996,
+       0.046
+      ],
+      [
+       0.006,
+       0.039
+      ],
+      [
+       0.00237962,
+       0.016
+      ],
+      [
+       0.0131988,
+       0.014
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.2182,
+      "Ib": 1.2154,
+      "Ic": 1.285
+     },
+     "voltage_rms": {
+      "Va": 126.6097,
+      "Vb": 126.1623,
+      "Vc": 125.7333
+     },
+     "pf_as_labelled": 0.015,
+     "seq_match_V_I": false
+    },
+    {
+     "file": "motor current data/Normal/torque30_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 7.5,
+     "f0_cycles_per_sample": 0.00119998,
+     "fs_if_50Hz": 41667.4,
+     "fs_if_60Hz": 50000.9,
+     "dc_offset": {
+      "Ia": 0.0032,
+      "Ib": 0.0019,
+      "Ic": 0.0007,
+      "Va": 0.0074,
+      "Vb": 0.0033,
+      "Vc": 0.0084
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.9583,
+       "Ib": 1.9668,
+       "Ic": 2.0544
+      },
+      "angle_deg_rel_first": {
+       "Ia": -0.0,
+       "Ib": 120.9,
+       "Ic": -117.8
+      },
+      "seq_ratio_neg_over_pos": 62.7011,
+      "sequence": "acb",
+      "unbalance_pct": 1.595
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 177.63,
+       "Vb": 177.07,
+       "Vc": 176.41
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": -120.1,
+       "Vc": 120.0
+      },
+      "seq_ratio_neg_over_pos": 0.0024,
+      "sequence": "abc",
+      "unbalance_pct": 0.241
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.065
+      ],
+      [
+       0.0083996,
+       0.041
+      ],
+      [
+       0.006,
+       0.033
+      ],
+      [
+       0.00236763,
+       0.021
+      ],
+      [
+       0.000615385,
+       0.012
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.39,
+      "Ib": 1.397,
+      "Ic": 1.4561
+     },
+     "voltage_rms": {
+      "Va": 125.6255,
+      "Vb": 125.2598,
+      "Vc": 124.7694
+     },
+     "pf_as_labelled": 0.011,
+     "seq_match_V_I": false
+    },
+    {
+     "file": "motor current data/Normal/torque40_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 6.21,
+     "f0_cycles_per_sample": 0.0012001,
+     "fs_if_50Hz": 41663.2,
+     "fs_if_60Hz": 49995.8,
+     "dc_offset": {
+      "Ia": 0.0035,
+      "Ib": 0.0027,
+      "Ic": -0.0004,
+      "Va": 0.0409,
+      "Vb": -0.0084,
+      "Vc": -0.0154
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 2.3214,
+       "Ib": 2.334,
+       "Ic": 2.3834
+      },
+      "angle_deg_rel_first": {
+       "Ia": 0.0,
+       "Ib": 121.4,
+       "Ic": -118.3
+      },
+      "seq_ratio_neg_over_pos": 130.1722,
+      "sequence": "acb",
+      "unbalance_pct": 0.768
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 175.47,
+       "Vb": 175.31,
+       "Vc": 174.36
+      },
+      "angle_deg_rel_first": {
+       "Va": -0.0,
+       "Vb": -120.1,
+       "Vc": 119.9
+      },
+      "seq_ratio_neg_over_pos": 0.0024,
+      "sequence": "abc",
+      "unbalance_pct": 0.238
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.048
+      ],
+      [
+       0.0084016,
+       0.032
+      ],
+      [
+       0.006,
+       0.029
+      ],
+      [
+       0.00235365,
+       0.017
+      ],
+      [
+       0.000623377,
+       0.016
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.6463,
+      "Ib": 1.6563,
+      "Ic": 1.69
+     },
+     "voltage_rms": {
+      "Va": 124.1343,
+      "Vb": 124.0138,
+      "Vc": 123.3608
+     },
+     "pf_as_labelled": -0.0,
+     "seq_match_V_I": false
+    },
+    {
+     "file": "motor current data/r1b/torque10_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 9.5,
+     "f0_cycles_per_sample": 0.00120035,
+     "fs_if_50Hz": 41654.4,
+     "fs_if_60Hz": 49985.3,
+     "dc_offset": {
+      "Ia": 0.0023,
+      "Ib": 0.0018,
+      "Ic": 0.002,
+      "Va": -0.0225,
+      "Vb": 0.0386,
+      "Vc": -0.0124
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.5767,
+       "Ib": 1.5722,
+       "Ic": 1.681
+      },
+      "angle_deg_rel_first": {
+       "Ia": 0.0,
+       "Ib": 121.4,
+       "Ic": -115.2
+      },
+      "seq_ratio_neg_over_pos": 35.7388,
+      "sequence": "acb",
+      "unbalance_pct": 2.798
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 179.64,
+       "Vb": 180.37,
+       "Vc": 178.84
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": 120.1,
+       "Vc": -119.8
+      },
+      "seq_ratio_neg_over_pos": 299.6327,
+      "sequence": "acb",
+      "unbalance_pct": 0.334
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.106
+      ],
+      [
+       0.000605395,
+       0.043
+      ],
+      [
+       0.006002,
+       0.042
+      ],
+      [
+       0.0017962,
+       0.035
+      ],
+      [
+       0.0084036,
+       0.03
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.1256,
+      "Ib": 1.1231,
+      "Ic": 1.1967
+     },
+     "voltage_rms": {
+      "Va": 127.0753,
+      "Vb": 127.6139,
+      "Vc": 126.5045
+     },
+     "pf_as_labelled": 0.764,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r1b/torque20_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 8.64,
+     "f0_cycles_per_sample": 0.00119992,
+     "fs_if_50Hz": 41669.5,
+     "fs_if_60Hz": 50003.5,
+     "dc_offset": {
+      "Ia": 0.0028,
+      "Ib": 0.0008,
+      "Ic": 0.0021,
+      "Va": 0.0043,
+      "Vb": -0.0051,
+      "Vc": 0.0015
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.7663,
+       "Ib": 1.7489,
+       "Ic": 1.8233
+      },
+      "angle_deg_rel_first": {
+       "Ia": 0.0,
+       "Ib": 122.3,
+       "Ic": -117.1
+      },
+      "seq_ratio_neg_over_pos": 131.3383,
+      "sequence": "acb",
+      "unbalance_pct": 0.761
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 178.76,
+       "Vb": 178.96,
+       "Vc": 177.89
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": 120.1,
+       "Vc": -120.0
+      },
+      "seq_ratio_neg_over_pos": 480.4279,
+      "sequence": "acb",
+      "unbalance_pct": 0.208
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.095
+      ],
+      [
+       0.006,
+       0.044
+      ],
+      [
+       0.0083996,
+       0.044
+      ],
+      [
+       0.000611389,
+       0.029
+      ],
+      [
+       0.00179021,
+       0.024
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.2588,
+      "Ib": 1.2482,
+      "Ic": 1.296
+     },
+     "voltage_rms": {
+      "Va": 126.5921,
+      "Vb": 126.7072,
+      "Vc": 125.9426
+     },
+     "pf_as_labelled": 0.891,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r1b/torque30_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 7.46,
+     "f0_cycles_per_sample": 0.0011996,
+     "fs_if_50Hz": 41680.7,
+     "fs_if_60Hz": 50016.8,
+     "dc_offset": {
+      "Ia": 0.0025,
+      "Ib": 0.0012,
+      "Ic": 0.0021,
+      "Va": 0.0164,
+      "Vb": -0.0063,
+      "Vc": -0.0097
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 2.0102,
+       "Ib": 1.9916,
+       "Ic": 2.0359
+      },
+      "angle_deg_rel_first": {
+       "Ia": 0.0,
+       "Ib": 122.6,
+       "Ic": -118.0
+      },
+      "seq_ratio_neg_over_pos": 135.2542,
+      "sequence": "acb",
+      "unbalance_pct": 0.739
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 178.3,
+       "Vb": 178.04,
+       "Vc": 177.17
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": 120.0,
+       "Vc": -120.1
+      },
+      "seq_ratio_neg_over_pos": 444.4305,
+      "sequence": "acb",
+      "unbalance_pct": 0.225
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0011988,
+       1.0
+      ],
+      [
+       0.0035984,
+       0.075
+      ],
+      [
+       0.0083976,
+       0.044
+      ],
+      [
+       0.005998,
+       0.035
+      ],
+      [
+       0.000615385,
+       0.028
+      ],
+      [
+       0.00178422,
+       0.02
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.4288,
+      "Ib": 1.4174,
+      "Ic": 1.4441
+     },
+     "voltage_rms": {
+      "Va": 126.1543,
+      "Vb": 125.964,
+      "Vc": 125.3323
+     },
+     "pf_as_labelled": 0.952,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r1b/torque40_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 6.34,
+     "f0_cycles_per_sample": 0.00119969,
+     "fs_if_50Hz": 41677.4,
+     "fs_if_60Hz": 50012.9,
+     "dc_offset": {
+      "Ia": 0.0003,
+      "Ib": -0.0001,
+      "Ic": 0.0002,
+      "Va": 0.0006,
+      "Vb": 0.0003,
+      "Vc": -0.0083
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 2.3591,
+       "Ib": 2.3898,
+       "Ic": 2.4003
+      },
+      "angle_deg_rel_first": {
+       "Ia": -0.0,
+       "Ib": 122.4,
+       "Ic": -117.6
+      },
+      "seq_ratio_neg_over_pos": 73.4958,
+      "sequence": "acb",
+      "unbalance_pct": 1.361
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 177.9,
+       "Vb": 177.68,
+       "Vc": 176.49
+      },
+      "angle_deg_rel_first": {
+       "Va": -0.0,
+       "Vb": 120.1,
+       "Vc": -120.0
+      },
+      "seq_ratio_neg_over_pos": 307.0326,
+      "sequence": "acb",
+      "unbalance_pct": 0.326
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0011988,
+       1.0
+      ],
+      [
+       0.0035984,
+       0.052
+      ],
+      [
+       0.0083976,
+       0.047
+      ],
+      [
+       0.005998,
+       0.026
+      ],
+      [
+       0.000623377,
+       0.019
+      ],
+      [
+       0.0241998,
+       0.017
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.6741,
+      "Ib": 1.6971,
+      "Ic": 1.7027
+     },
+     "voltage_rms": {
+      "Va": 125.8448,
+      "Vb": 125.6791,
+      "Vc": 124.8497
+     },
+     "pf_as_labelled": 0.985,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r2b/torque10_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 9.97,
+     "f0_cycles_per_sample": 0.00119877,
+     "fs_if_50Hz": 41709.5,
+     "fs_if_60Hz": 50051.4,
+     "dc_offset": {
+      "Ia": 0.0024,
+      "Ib": -0.0002,
+      "Ic": 0.0025,
+      "Va": 0.0152,
+      "Vb": -0.0057,
+      "Vc": -0.002
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.4773,
+       "Ib": 1.4443,
+       "Ic": 1.567
+      },
+      "angle_deg_rel_first": {
+       "Ia": -0.0,
+       "Ib": 121.2,
+       "Ic": -116.7
+      },
+      "seq_ratio_neg_over_pos": 49.9118,
+      "sequence": "acb",
+      "unbalance_pct": 2.004
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 177.35,
+       "Vb": 178.0,
+       "Vc": 176.8
+      },
+      "angle_deg_rel_first": {
+       "Va": -0.0,
+       "Vb": 120.0,
+       "Vc": -120.0
+      },
+      "seq_ratio_neg_over_pos": 511.0426,
+      "sequence": "acb",
+      "unbalance_pct": 0.196
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0011988,
+       1.0
+      ],
+      [
+       0.0035964,
+       0.11
+      ],
+      [
+       0.00599401,
+       0.041
+      ],
+      [
+       0.00839161,
+       0.039
+      ],
+      [
+       0.000605395,
+       0.028
+      ],
+      [
+       0.00179221,
+       0.025
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.054,
+      "Ib": 1.031,
+      "Ic": 1.1142
+     },
+     "voltage_rms": {
+      "Va": 125.4813,
+      "Vb": 125.9276,
+      "Vc": 125.0766
+     },
+     "pf_as_labelled": 0.782,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r2b/torque20_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 8.73,
+     "f0_cycles_per_sample": 0.00120037,
+     "fs_if_50Hz": 41653.9,
+     "fs_if_60Hz": 49984.7,
+     "dc_offset": {
+      "Ia": 0.001,
+      "Ib": 0.0007,
+      "Ic": 0.0023,
+      "Va": 0.0148,
+      "Vb": 0.0353,
+      "Vc": -0.035
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.6776,
+       "Ib": 1.6609,
+       "Ic": 1.7266
+      },
+      "angle_deg_rel_first": {
+       "Ia": 0.0,
+       "Ib": 123.0,
+       "Ic": -117.1
+      },
+      "seq_ratio_neg_over_pos": 154.2656,
+      "sequence": "acb",
+      "unbalance_pct": 0.648
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 177.35,
+       "Vb": 177.25,
+       "Vc": 176.25
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": 120.1,
+       "Vc": -120.0
+      },
+      "seq_ratio_neg_over_pos": 423.7922,
+      "sequence": "acb",
+      "unbalance_pct": 0.236
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.081
+      ],
+      [
+       0.006002,
+       0.042
+      ],
+      [
+       0.000611389,
+       0.04
+      ],
+      [
+       0.0084036,
+       0.039
+      ],
+      [
+       0.00179021,
+       0.03
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.1954,
+      "Ib": 1.184,
+      "Ic": 1.2275
+     },
+     "voltage_rms": {
+      "Va": 125.4733,
+      "Vb": 125.3861,
+      "Vc": 124.704
+     },
+     "pf_as_labelled": 0.901,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r2b/torque30_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 7.35,
+     "f0_cycles_per_sample": 0.00119996,
+     "fs_if_50Hz": 41668.2,
+     "fs_if_60Hz": 50001.8,
+     "dc_offset": {
+      "Ia": -0.0003,
+      "Ib": -0.0004,
+      "Ic": 0.0042,
+      "Va": -0.0037,
+      "Vb": -0.028,
+      "Vc": 0.0339
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.9894,
+       "Ib": 1.9765,
+       "Ic": 2.0323
+      },
+      "angle_deg_rel_first": {
+       "Ia": -0.0,
+       "Ib": 122.5,
+       "Ic": -118.0
+      },
+      "seq_ratio_neg_over_pos": 208.0736,
+      "sequence": "acb",
+      "unbalance_pct": 0.481
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 178.61,
+       "Vb": 178.51,
+       "Vc": 177.4
+      },
+      "angle_deg_rel_first": {
+       "Va": -0.0,
+       "Vb": 120.0,
+       "Vc": -120.1
+      },
+      "seq_ratio_neg_over_pos": 467.1064,
+      "sequence": "acb",
+      "unbalance_pct": 0.214
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.078
+      ],
+      [
+       0.0083996,
+       0.048
+      ],
+      [
+       0.000617383,
+       0.035
+      ],
+      [
+       0.006,
+       0.035
+      ],
+      [
+       0.00178422,
+       0.024
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.4159,
+      "Ib": 1.4072,
+      "Ic": 1.4442
+     },
+     "voltage_rms": {
+      "Va": 126.3807,
+      "Vb": 126.281,
+      "Vc": 125.5271
+     },
+     "pf_as_labelled": 0.959,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r2b/torque40_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 6.2,
+     "f0_cycles_per_sample": 0.00119976,
+     "fs_if_50Hz": 41674.9,
+     "fs_if_60Hz": 50009.9,
+     "dc_offset": {
+      "Ia": 0.002,
+      "Ib": -0.0002,
+      "Ic": 0.0015,
+      "Va": 0.0236,
+      "Vb": -0.0105,
+      "Vc": -0.0068
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 2.3173,
+       "Ib": 2.3248,
+       "Ic": 2.389
+      },
+      "angle_deg_rel_first": {
+       "Ia": 0.0,
+       "Ib": 121.3,
+       "Ic": -118.5
+      },
+      "seq_ratio_neg_over_pos": 141.4524,
+      "sequence": "acb",
+      "unbalance_pct": 0.707
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 177.21,
+       "Vb": 177.32,
+       "Vc": 176.0
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": 119.9,
+       "Vc": -120.0
+      },
+      "seq_ratio_neg_over_pos": 486.131,
+      "sequence": "acb",
+      "unbalance_pct": 0.206
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0011988,
+       1.0
+      ],
+      [
+       0.0035984,
+       0.057
+      ],
+      [
+       0.0083976,
+       0.041
+      ],
+      [
+       0.000623377,
+       0.034
+      ],
+      [
+       0.005998,
+       0.026
+      ],
+      [
+       0.00177622,
+       0.021
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.6474,
+      "Ib": 1.6539,
+      "Ic": 1.6973
+     },
+     "voltage_rms": {
+      "Va": 125.4658,
+      "Vb": 125.528,
+      "Vc": 124.6029
+     },
+     "pf_as_labelled": 0.985,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r3b/torque10_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 9.53,
+     "f0_cycles_per_sample": 0.00119986,
+     "fs_if_50Hz": 41671.4,
+     "fs_if_60Hz": 50005.7,
+     "dc_offset": {
+      "Ia": 0.0009,
+      "Ib": 0.0001,
+      "Ic": 0.0027,
+      "Va": -0.0017,
+      "Vb": -0.0041,
+      "Vc": 0.0015
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.5177,
+       "Ib": 1.4821,
+       "Ic": 1.5875
+      },
+      "angle_deg_rel_first": {
+       "Ia": -0.0,
+       "Ib": 122.4,
+       "Ic": -116.4
+      },
+      "seq_ratio_neg_over_pos": 96.614,
+      "sequence": "acb",
+      "unbalance_pct": 1.035
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 178.86,
+       "Vb": 179.11,
+       "Vc": 177.94
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": 120.0,
+       "Vc": -120.0
+      },
+      "seq_ratio_neg_over_pos": 470.0805,
+      "sequence": "acb",
+      "unbalance_pct": 0.213
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.119
+      ],
+      [
+       0.0083996,
+       0.042
+      ],
+      [
+       0.000605395,
+       0.041
+      ],
+      [
+       0.006,
+       0.039
+      ],
+      [
+       0.00179421,
+       0.035
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.0843,
+      "Ib": 1.0586,
+      "Ic": 1.1293
+     },
+     "voltage_rms": {
+      "Va": 126.5393,
+      "Vb": 126.6911,
+      "Vc": 125.8611
+     },
+     "pf_as_labelled": 0.775,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r3b/torque20_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 8.4,
+     "f0_cycles_per_sample": 0.0012,
+     "fs_if_50Hz": 41666.8,
+     "fs_if_60Hz": 50000.2,
+     "dc_offset": {
+      "Ia": 0.0009,
+      "Ib": 0.0001,
+      "Ic": 0.0027,
+      "Va": 0.007,
+      "Vb": -0.0025,
+      "Vc": 0.0041
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.7078,
+       "Ib": 1.6695,
+       "Ic": 1.7289
+      },
+      "angle_deg_rel_first": {
+       "Ia": -0.0,
+       "Ib": 123.6,
+       "Ic": -117.7
+      },
+      "seq_ratio_neg_over_pos": 97.2947,
+      "sequence": "acb",
+      "unbalance_pct": 1.028
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 177.83,
+       "Vb": 177.55,
+       "Vc": 176.58
+      },
+      "angle_deg_rel_first": {
+       "Va": -0.0,
+       "Vb": 120.0,
+       "Vc": -120.2
+      },
+      "seq_ratio_neg_over_pos": 386.5118,
+      "sequence": "acb",
+      "unbalance_pct": 0.259
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.1
+      ],
+      [
+       0.0083996,
+       0.043
+      ],
+      [
+       0.006,
+       0.041
+      ],
+      [
+       0.00237762,
+       0.017
+      ],
+      [
+       0.0132008,
+       0.014
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.2168,
+      "Ib": 1.1893,
+      "Ic": 1.2288
+     },
+     "voltage_rms": {
+      "Va": 125.8983,
+      "Vb": 125.6658,
+      "Vc": 125.007
+     },
+     "pf_as_labelled": 0.896,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r3b/torque30_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 7.29,
+     "f0_cycles_per_sample": 0.00119989,
+     "fs_if_50Hz": 41670.5,
+     "fs_if_60Hz": 50004.6,
+     "dc_offset": {
+      "Ia": 0.0002,
+      "Ib": -0.0001,
+      "Ic": 0.0029,
+      "Va": -0.0082,
+      "Vb": 0.0053,
+      "Vc": 0.0068
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.9833,
+       "Ib": 1.9904,
+       "Ic": 2.0195
+      },
+      "angle_deg_rel_first": {
+       "Ia": 0.0,
+       "Ib": 123.2,
+       "Ic": -117.3
+      },
+      "seq_ratio_neg_over_pos": 77.5138,
+      "sequence": "acb",
+      "unbalance_pct": 1.29
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 177.79,
+       "Vb": 177.48,
+       "Vc": 176.23
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": 120.1,
+       "Vc": -120.1
+      },
+      "seq_ratio_neg_over_pos": 314.1016,
+      "sequence": "acb",
+      "unbalance_pct": 0.318
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.077
+      ],
+      [
+       0.0083996,
+       0.046
+      ],
+      [
+       0.006,
+       0.034
+      ],
+      [
+       0.000617383,
+       0.029
+      ],
+      [
+       0.00236563,
+       0.018
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.4108,
+      "Ib": 1.4166,
+      "Ic": 1.4343
+     },
+     "voltage_rms": {
+      "Va": 125.7653,
+      "Vb": 125.5213,
+      "Vc": 124.6378
+     },
+     "pf_as_labelled": 0.957,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r3b/torque40_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 6.01,
+     "f0_cycles_per_sample": 0.00119942,
+     "fs_if_50Hz": 41686.9,
+     "fs_if_60Hz": 50024.3,
+     "dc_offset": {
+      "Ia": 0.0007,
+      "Ib": -0.0003,
+      "Ic": 0.0028,
+      "Va": 0.0207,
+      "Vb": 0.0076,
+      "Vc": -0.0388
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 2.3557,
+       "Ib": 2.372,
+       "Ic": 2.4113
+      },
+      "angle_deg_rel_first": {
+       "Ia": 0.0,
+       "Ib": 121.9,
+       "Ic": -118.1
+      },
+      "seq_ratio_neg_over_pos": 121.8247,
+      "sequence": "acb",
+      "unbalance_pct": 0.821
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 177.43,
+       "Vb": 177.26,
+       "Vc": 176.02
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": 120.0,
+       "Vc": -120.0
+      },
+      "seq_ratio_neg_over_pos": 369.379,
+      "sequence": "acb",
+      "unbalance_pct": 0.271
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0011988,
+       1.0
+      ],
+      [
+       0.0035984,
+       0.065
+      ],
+      [
+       0.0083956,
+       0.039
+      ],
+      [
+       0.000623377,
+       0.027
+      ],
+      [
+       0.005996,
+       0.022
+      ],
+      [
+       0.00235165,
+       0.014
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.6753,
+      "Ib": 1.6893,
+      "Ic": 1.7137
+     },
+     "voltage_rms": {
+      "Va": 125.5801,
+      "Vb": 125.4259,
+      "Vc": 124.5306
+     },
+     "pf_as_labelled": 0.984,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r4b/torque10_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 8.97,
+     "f0_cycles_per_sample": 0.00119969,
+     "fs_if_50Hz": 41677.6,
+     "fs_if_60Hz": 50013.1,
+     "dc_offset": {
+      "Ia": 0.0003,
+      "Ib": 0.0042,
+      "Ic": -0.0012,
+      "Va": 0.0093,
+      "Vb": 0.012,
+      "Vc": -0.0254
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.6077,
+       "Ib": 1.5546,
+       "Ic": 1.6782
+      },
+      "angle_deg_rel_first": {
+       "Ia": -0.0,
+       "Ib": 121.2,
+       "Ic": -117.5
+      },
+      "seq_ratio_neg_over_pos": 70.7658,
+      "sequence": "acb",
+      "unbalance_pct": 1.413
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 178.48,
+       "Vb": 179.0,
+       "Vc": 178.21
+      },
+      "angle_deg_rel_first": {
+       "Va": -0.0,
+       "Vb": 120.0,
+       "Vc": -120.0
+      },
+      "seq_ratio_neg_over_pos": 876.8477,
+      "sequence": "acb",
+      "unbalance_pct": 0.114
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0011988,
+       1.0
+      ],
+      [
+       0.0035984,
+       0.12
+      ],
+      [
+       0.005998,
+       0.045
+      ],
+      [
+       0.000605395,
+       0.039
+      ],
+      [
+       0.00179421,
+       0.039
+      ],
+      [
+       0.0083976,
+       0.038
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.1482,
+      "Ib": 1.1096,
+      "Ic": 1.1946
+     },
+     "voltage_rms": {
+      "Va": 126.2732,
+      "Vb": 126.6094,
+      "Vc": 126.0829
+     },
+     "pf_as_labelled": 0.762,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r4b/torque20_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 7.74,
+     "f0_cycles_per_sample": 0.00120008,
+     "fs_if_50Hz": 41663.8,
+     "fs_if_60Hz": 49996.6,
+     "dc_offset": {
+      "Ia": 0.001,
+      "Ib": -0.0004,
+      "Ic": 0.0022,
+      "Va": -0.0169,
+      "Vb": 0.039,
+      "Vc": -0.0154
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 1.8041,
+       "Ib": 1.7581,
+       "Ic": 1.8641
+      },
+      "angle_deg_rel_first": {
+       "Ia": 0.0,
+       "Ib": 121.4,
+       "Ic": -118.3
+      },
+      "seq_ratio_neg_over_pos": 120.0205,
+      "sequence": "acb",
+      "unbalance_pct": 0.833
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 178.67,
+       "Vb": 178.84,
+       "Vc": 178.18
+      },
+      "angle_deg_rel_first": {
+       "Va": 0.0,
+       "Vb": 120.0,
+       "Vc": -120.1
+      },
+      "seq_ratio_neg_over_pos": 1036.5132,
+      "sequence": "acb",
+      "unbalance_pct": 0.096
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.102
+      ],
+      [
+       0.0084016,
+       0.038
+      ],
+      [
+       0.006,
+       0.035
+      ],
+      [
+       0.000611389,
+       0.023
+      ],
+      [
+       0.00178821,
+       0.018
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.2866,
+      "Ib": 1.255,
+      "Ic": 1.3249
+     },
+     "voltage_rms": {
+      "Va": 126.4459,
+      "Vb": 126.5558,
+      "Vc": 126.105
+     },
+     "pf_as_labelled": 0.884,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r4b/torque30_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 6.94,
+     "f0_cycles_per_sample": 0.00119999,
+     "fs_if_50Hz": 41667.2,
+     "fs_if_60Hz": 50000.6,
+     "dc_offset": {
+      "Ia": 0.0002,
+      "Ib": -0.0008,
+      "Ic": 0.0026,
+      "Va": 0.0146,
+      "Vb": -0.0108,
+      "Vc": -0.0021
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 2.0592,
+       "Ib": 2.0574,
+       "Ic": 2.1034
+      },
+      "angle_deg_rel_first": {
+       "Ia": -0.0,
+       "Ib": 122.6,
+       "Ic": -117.5
+      },
+      "seq_ratio_neg_over_pos": 113.9499,
+      "sequence": "acb",
+      "unbalance_pct": 0.878
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 178.21,
+       "Vb": 178.12,
+       "Vc": 177.2
+      },
+      "angle_deg_rel_first": {
+       "Va": -0.0,
+       "Vb": 120.2,
+       "Vc": -120.0
+      },
+      "seq_ratio_neg_over_pos": 361.9216,
+      "sequence": "acb",
+      "unbalance_pct": 0.276
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.085
+      ],
+      [
+       0.0083996,
+       0.037
+      ],
+      [
+       0.006,
+       0.032
+      ],
+      [
+       0.00178222,
+       0.017
+      ],
+      [
+       0.00236563,
+       0.015
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.4653,
+      "Ib": 1.4653,
+      "Ic": 1.4947
+     },
+     "voltage_rms": {
+      "Va": 126.0801,
+      "Vb": 125.9999,
+      "Vc": 125.3431
+     },
+     "pf_as_labelled": 0.946,
+     "seq_match_V_I": true
+    },
+    {
+     "file": "motor current data/r4b/torque40_0.csv",
+     "n_rows": 1001000,
+     "steady_rows": 500500,
+     "startup_peak_over_steady_rms": 5.66,
+     "f0_cycles_per_sample": 0.00119983,
+     "fs_if_50Hz": 41672.5,
+     "fs_if_60Hz": 50007.0,
+     "dc_offset": {
+      "Ia": 0.0008,
+      "Ib": 0.0036,
+      "Ic": 0.0012,
+      "Va": 0.0225,
+      "Vb": 0.0134,
+      "Vc": -0.0259
+     },
+     "nan_count": 0,
+     "current_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Ia": 2.411,
+       "Ib": 2.425,
+       "Ic": 2.4674
+      },
+      "angle_deg_rel_first": {
+       "Ia": -0.0,
+       "Ib": 121.8,
+       "Ic": -118.1
+      },
+      "seq_ratio_neg_over_pos": 123.8611,
+      "sequence": "acb",
+      "unbalance_pct": 0.807
+     },
+     "voltage_3ph": {
+      "f0_hz": 0.001,
+      "amp": {
+       "Va": 177.34,
+       "Vb": 177.26,
+       "Vc": 176.23
+      },
+      "angle_deg_rel_first": {
+       "Va": -0.0,
+       "Vb": 120.1,
+       "Vc": -120.0
+      },
+      "seq_ratio_neg_over_pos": 366.9062,
+      "sequence": "acb",
+      "unbalance_pct": 0.273
+     },
+     "top_peaks_Ia_cyc_per_sample": [
+      [
+       0.0012008,
+       1.0
+      ],
+      [
+       0.0036004,
+       0.067
+      ],
+      [
+       0.0083996,
+       0.029
+      ],
+      [
+       0.006,
+       0.025
+      ],
+      [
+       0.00177622,
+       0.014
+      ],
+      [
+       0.00235165,
+       0.013
+      ]
+     ],
+     "current_rms": {
+      "Ia": 1.7157,
+      "Ib": 1.7263,
+      "Ic": 1.754
+     },
+     "voltage_rms": {
+      "Va": 125.4355,
+      "Vb": 125.3557,
+      "Vc": 124.6437
+     },
+     "pf_as_labelled": 0.978,
+     "seq_match_V_I": true
+    }
+   ],
+   "fs_estimate": {
+    "fs_if_60Hz_median": 50004.1,
+    "fs_if_50Hz_median": 41670.05,
+    "n_rows": 1001000,
+    "yorum": "60 Hz hipotezi her dosyada ~50 kHz (yuvarlak) veriyor; 1 001 000 satır = 20,02 s. KESTİRİM: fs = 50 kHz, şebeke 60 Hz."
+   },
+   "inspect_seconds": 290.1
+  },
+  {
+   "id": "liman_c",
+   "label_tag": "[GERÇEK AÇIK VERİ SETİ]",
+   "name": "LIMAN-C: Three-Phase Induction-Motor Current Measurements under Multiple Fault and Load Conditions",
+   "source_url": "https://data.mendeley.com/datasets/kccmrf3864/1",
+   "access": "Mendeley doğrudan indirme",
+   "license": "CC BY 4.0",
+   "citation": "A. Khizhik, S. Ali, A. Ryzhikov, D. Derkach (HSE University), LIMAN LLC verisi, Mendeley Data v1, doi:10.17632/kccmrf3864.1",
+   "motor": "3 faz asenkron (4 ayrı fiziksel motor grubu)",
+   "warnings": [
+    "Her durum farklı bir fiziksel motor grubundan: sağlam↔arızalı farkı motor farkıyla karışık (yayıncı açıkça uyarıyor). Değerlendirme motor-grubu dışı (OOD) olarak raporlanmalı.",
+    "Akım değerinin birimi/kalibrasyonu belgelenmemiş.",
+    "Sarım kısa devresi grubu yalnız %60/80/100 yükte."
+   ],
+   "recordings_columns": [
+    "recording_id",
+    "base_id",
+    "experiment_id",
+    "source_group_id",
+    "state",
+    "load_condition",
+    "collection_date",
+    "source_channel_count",
+    "num_samples_per_channel",
+    "sampling_rate_hz",
+    "documented_duration_s",
+    "channel_1_archive_path",
+    "channel_2_archive_path",
+    "channel_3_archive_path"
+   ],
+   "nominal_motor_configuration": "schema_version: liman_c_nominal_motor_configuration_v1\nscope: nominal configuration supplied with the source payload\nqualification: nominal metadata, not a serial-numbered nameplate receipt for every source group\nmotor:\n  model: \"АИP 80B4 IM1081\"\n  rated_power_kw: 1.5\n  rated_speed_rpm: 1390\n  rated_voltage_and_frequency: \"380 V / 50 Hz\"\n  efficiency_percent: 78\n  nominal_current_a: 6.39\n  power_factor: 0.79\n  bearing_type: \"6204\"\nmcsa_context:\n  nominal_supply_frequency_hz: 50\n  sampling_rate_hz: 4096\n  nominal_slip: 0.073\n  pole_pairs: 2\n  nominal_rotational_frequency_hz: 23.17\n  bearing_ball_count: 8\n  bearing_contact_angle_rad: 0\n  bearing_pitch_diameter_mm: 34.5\n  bearing_ball_diameter_mm: 7.94\nlimitations:\n  - Exact serial identity for each source motor group is not supplied.\n  - Actual voltage, speed, torque, and supply realization are not measured per recording in this release.\n  - Current-sensor and data-acquisition transfer documentation is not included.\n",
+   "state_load_counts": [
+    {
+     "source_group_id": "G1",
+     "state": "rotor bar defect",
+     "load_condition": 0,
+     "recording_count": 21,
+     "channel_file_count": 63
+    },
+    {
+     "source_group_id": "G1",
+     "state": "rotor bar defect",
+     "load_condition": 20,
+     "recording_count": 21,
+     "channel_file_count": 63
+    },
+    {
+     "source_group_id": "G1",
+     "state": "rotor bar defect",
+     "load_condition": 40,
+     "recording_count": 23,
+     "channel_file_count": 69
+    },
+    {
+     "source_group_id": "G1",
+     "state": "rotor bar defect",
+     "load_condition": 60,
+     "recording_count": 25,
+     "channel_file_count": 75
+    },
+    {
+     "source_group_id": "G1",
+     "state": "rotor bar defect",
+     "load_condition": 80,
+     "recording_count": 22,
+     "channel_file_count": 66
+    },
+    {
+     "source_group_id": "G1",
+     "state": "rotor bar defect",
+     "load_condition": 100,
+     "recording_count": 24,
+     "channel_file_count": 72
+    },
+    {
+     "source_group_id": "G2",
+     "state": "normal",
+     "load_condition": 0,
+     "recording_count": 21,
+     "channel_file_count": 63
+    },
+    {
+     "source_group_id": "G2",
+     "state": "normal",
+     "load_condition": 20,
+     "recording_count": 23,
+     "channel_file_count": 69
+    },
+    {
+     "source_group_id": "G2",
+     "state": "normal",
+     "load_condition": 40,
+     "recording_count": 20,
+     "channel_file_count": 60
+    },
+    {
+     "source_group_id": "G2",
+     "state": "normal",
+     "load_condition": 60,
+     "recording_count": 22,
+     "channel_file_count": 66
+    },
+    {
+     "source_group_id": "G2",
+     "state": "normal",
+     "load_condition": 80,
+     "recording_count": 21,
+     "channel_file_count": 63
+    },
+    {
+     "source_group_id": "G2",
+     "state": "normal",
+     "load_condition": 100,
+     "recording_count": 21,
+     "channel_file_count": 63
+    },
+    {
+     "source_group_id": "G3",
+     "state": "bearing defect",
+     "load_condition": 0,
+     "recording_count": 22,
+     "channel_file_count": 66
+    },
+    {
+     "source_group_id": "G3",
+     "state": "bearing defect",
+     "load_condition": 20,
+     "recording_count": 21,
+     "channel_file_count": 63
+    },
+    {
+     "source_group_id": "G3",
+     "state": "bearing defect",
+     "load_condition": 40,
+     "recording_count": 25,
+     "channel_file_count": 75
+    },
+    {
+     "source_group_id": "G3",
+     "state": "bearing defect",
+     "load_condition": 60,
+     "recording_count": 23,
+     "channel_file_count": 69
+    },
+    {
+     "source_group_id": "G3",
+     "state": "bearing defect",
+     "load_condition": 80,
+     "recording_count": 25,
+     "channel_file_count": 75
+    },
+    {
+     "source_group_id": "G3",
+     "state": "bearing defect",
+     "load_condition": 100,
+     "recording_count": 23,
+     "channel_file_count": 69
+    },
+    {
+     "source_group_id": "G4",
+     "state": "inter-turn short circuits",
+     "load_condition": 60,
+     "recording_count": 28,
+     "channel_file_count": 84
+    },
+    {
+     "source_group_id": "G4",
+     "state": "inter-turn short circuits",
+     "load_condition": 80,
+     "recording_count": 23,
+     "channel_file_count": 69
+    },
+    {
+     "source_group_id": "G4",
+     "state": "inter-turn short circuits",
+     "load_condition": 100,
+     "recording_count": 26,
+     "channel_file_count": 78
+    }
+   ],
+   "format": "CSV (kanal başına bir dosya, zip içinde)",
+   "n_files": 1440,
+   "disk_bytes": 254991999,
+   "channels_columns": [
+    "measurement_id",
+    "recording_id",
+    "base_id",
+    "experiment_id",
+    "source_group_id",
+    "state",
+    "load_condition",
+    "source_channel",
+    "num_samples",
+    "missing_value_count",
+    "leading_missing_count",
+    "internal_missing_count",
+    "maximum_consecutive_missing_samples",
+    "archive_path",
+    "sha256"
+   ],
+   "labels": {
+    "bearing defect": {
+     "n_recordings": 139,
+     "bucket": 4
+    },
+    "inter-turn short circuits": {
+     "n_recordings": 77,
+     "bucket": 3
+    },
+    "normal": {
+     "n_recordings": 128,
+     "bucket": 0
+    },
+    "rotor bar defect": {
+     "n_recordings": 136,
+     "bucket": 3
+    }
+   },
+   "physics_checks": [
+    {
+     "state": "bearing defect",
+     "load": 40,
+     "recording": "LIMAN-C:experiment_1:1727863302",
+     "fs_hz_from_time": 4096.0,
+     "f0_hz": 49.791,
+     "amp": {
+      "A(src1)": 3.6745,
+      "B(src3+1)": 3.5326,
+      "C(src2)": 3.6701
+     },
+     "angle_deg_rel_first": {
+      "A(src1)": 0.0,
+      "B(src3+1)": -119.2,
+      "C(src2)": 122.8
+     },
+     "seq_ratio_neg_over_pos": 0.0273,
+     "sequence": "abc",
+     "unbalance_pct": 2.727,
+     "rms": {
+      "A(src1)": 2.5997,
+      "B(src3+1)": 2.4998,
+      "C(src2)": 2.598
+     },
+     "top_peaks_A": [
+      [
+       49.753,
+       1.0
+      ],
+      [
+       50.2531,
+       0.03
+      ],
+      [
+       29.7518,
+       0.013
+      ],
+      [
+       348.521,
+       0.013
+      ],
+      [
+       43.0026,
+       0.013
+      ],
+      [
+       36.2522,
+       0.011
+      ]
+     ],
+     "nan_count": 0
+    },
+    {
+     "state": "bearing defect",
+     "load": 80,
+     "recording": "LIMAN-C:experiment_1:1727864522",
+     "fs_hz_from_time": 4096.0,
+     "f0_hz": 49.813,
+     "amp": {
+      "A(src1)": 3.6464,
+      "B(src3+1)": 3.5646,
+      "C(src2)": 3.6277
+     },
+     "angle_deg_rel_first": {
+      "A(src1)": 0.0,
+      "B(src3+1)": -119.8,
+      "C(src2)": 121.7
+     },
+     "seq_ratio_neg_over_pos": 0.016,
+     "sequence": "abc",
+     "unbalance_pct": 1.602,
+     "rms": {
+      "A(src1)": 2.5805,
+      "B(src3+1)": 2.5206,
+      "C(src2)": 2.5675
+     },
+     "top_peaks_A": [
+      [
+       49.753,
+       1.0
+      ],
+      [
+       50.2531,
+       0.056
+      ],
+      [
+       43.0026,
+       0.011
+      ],
+      [
+       149.509,
+       0.01
+      ],
+      [
+       29.7518,
+       0.009
+      ],
+      [
+       56.5034,
+       0.008
+      ]
+     ],
+     "nan_count": 0
+    },
+    {
+     "state": "inter-turn short circuits",
+     "load": 60,
+     "recording": "LIMAN-C:experiment_1:1727936397",
+     "fs_hz_from_time": 4096.0,
+     "f0_hz": 49.836,
+     "amp": {
+      "A(src1)": 3.7577,
+      "B(src3+1)": 3.6475,
+      "C(src2)": 3.6739
+     },
+     "angle_deg_rel_first": {
+      "A(src1)": -0.0,
+      "B(src3+1)": -120.9,
+      "C(src2)": 121.5
+     },
+     "seq_ratio_neg_over_pos": 0.0212,
+     "sequence": "abc",
+     "unbalance_pct": 2.117,
+     "rms": {
+      "A(src1)": 2.6588,
+      "B(src3+1)": 2.583,
+      "C(src2)": 2.5991
+     },
+     "top_peaks_A": [
+      [
+       49.753,
+       1.0
+      ],
+      [
+       50.2531,
+       0.091
+      ],
+      [
+       249.265,
+       0.014
+      ],
+      [
+       149.509,
+       0.013
+      ],
+      [
+       29.5018,
+       0.01
+      ],
+      [
+       25.0015,
+       0.01
+      ]
+     ],
+     "nan_count": 0
+    },
+    {
+     "state": "inter-turn short circuits",
+     "load": 100,
+     "recording": "LIMAN-C:experiment_1:1727937257",
+     "fs_hz_from_time": 4096.0,
+     "f0_hz": 49.824,
+     "amp": {
+      "A(src1)": 3.7244,
+      "B(src3+1)": 3.6315,
+      "C(src2)": 3.7132
+     },
+     "angle_deg_rel_first": {
+      "A(src1)": 0.0,
+      "B(src3+1)": -119.6,
+      "C(src2)": 121.9
+     },
+     "seq_ratio_neg_over_pos": 0.018,
+     "sequence": "abc",
+     "unbalance_pct": 1.802,
+     "rms": {
+      "A(src1)": 2.6381,
+      "B(src3+1)": 2.5681,
+      "C(src2)": 2.6261
+     },
+     "top_peaks_A": [
+      [
+       49.753,
+       1.0
+      ],
+      [
+       50.2531,
+       0.071
+      ],
+      [
+       249.015,
+       0.017
+      ],
+      [
+       101.256,
+       0.01
+      ],
+      [
+       149.509,
+       0.01
+      ],
+      [
+       348.771,
+       0.009
+      ]
+     ],
+     "nan_count": 0
+    },
+    {
+     "state": "normal",
+     "load": 20,
+     "recording": "LIMAN-C:experiment_1:1727788930",
+     "fs_hz_from_time": 4096.0,
+     "f0_hz": 49.807,
+     "amp": {
+      "A(src1)": 3.6491,
+      "B(src3+1)": 3.5426,
+      "C(src2)": 3.5945
+     },
+     "angle_deg_rel_first": {
+      "A(src1)": 0.0,
+      "B(src3+1)": -120.2,
+      "C(src2)": 121.8
+     },
+     "seq_ratio_neg_over_pos": 0.0196,
+     "sequence": "abc",
+     "unbalance_pct": 1.963,
+     "rms": {
+      "A(src1)": 2.5831,
+      "B(src3+1)": 2.5074,
+      "C(src2)": 2.5455
+     },
+     "top_peaks_A": [
+      [
+       49.7561,
+       1.0
+      ],
+      [
+       50.2561,
+       0.05
+      ],
+      [
+       49.256,
+       0.028
+      ],
+      [
+       249.03,
+       0.018
+      ],
+      [
+       149.518,
+       0.01
+      ],
+      [
+       43.0052,
+       0.009
+      ]
+     ],
+     "nan_count": 1
+    },
+    {
+     "state": "normal",
+     "load": 60,
+     "recording": "LIMAN-C:experiment_1:1727790130",
+     "fs_hz_from_time": 4096.0,
+     "f0_hz": 49.821,
+     "amp": {
+      "A(src1)": 3.6312,
+      "B(src3+1)": 3.5558,
+      "C(src2)": 3.5631
+     },
+     "angle_deg_rel_first": {
+      "A(src1)": 0.0,
+      "B(src3+1)": -120.7,
+      "C(src2)": 121.1
+     },
+     "seq_ratio_neg_over_pos": 0.0161,
+     "sequence": "abc",
+     "unbalance_pct": 1.614,
+     "rms": {
+      "A(src1)": 2.5673,
+      "B(src3+1)": 2.5159,
+      "C(src2)": 2.5212
+     },
+     "top_peaks_A": [
+      [
+       49.753,
+       1.0
+      ],
+      [
+       50.2531,
+       0.067
+      ],
+      [
+       249.015,
+       0.016
+      ],
+      [
+       149.509,
+       0.011
+      ],
+      [
+       348.771,
+       0.009
+      ],
+      [
+       49.003,
+       0.008
+      ]
+     ],
+     "nan_count": 1
+    },
+    {
+     "state": "rotor bar defect",
+     "load": 40,
+     "recording": "LIMAN-C:experiment_1:1727784250",
+     "fs_hz_from_time": 4096.0,
+     "f0_hz": 49.844,
+     "amp": {
+      "A(src1)": 3.7808,
+      "B(src3+1)": 3.6566,
+      "C(src2)": 3.8172
+     },
+     "angle_deg_rel_first": {
+      "A(src1)": -0.0,
+      "B(src3+1)": -118.5,
+      "C(src2)": 122.8
+     },
+     "seq_ratio_neg_over_pos": 0.0271,
+     "sequence": "abc",
+     "unbalance_pct": 2.707,
+     "rms": {
+      "A(src1)": 2.6772,
+      "B(src3+1)": 2.5917,
+      "C(src2)": 2.7032
+     },
+     "top_peaks_A": [
+      [
+       49.753,
+       1.0
+      ],
+      [
+       50.2531,
+       0.107
+      ],
+      [
+       43.5027,
+       0.039
+      ],
+      [
+       56.2534,
+       0.021
+      ],
+      [
+       249.265,
+       0.019
+      ],
+      [
+       101.256,
+       0.011
+      ]
+     ],
+     "nan_count": 0
+    },
+    {
+     "state": "rotor bar defect",
+     "load": 80,
+     "recording": "LIMAN-C:experiment_1:1727785790",
+     "fs_hz_from_time": 4096.0,
+     "f0_hz": 49.818,
+     "amp": {
+      "A(src1)": 3.7397,
+      "B(src3+1)": 3.6872,
+      "C(src2)": 3.7909
+     },
+     "angle_deg_rel_first": {
+      "A(src1)": -0.0,
+      "B(src3+1)": -118.8,
+      "C(src2)": 121.7
+     },
+     "seq_ratio_neg_over_pos": 0.0166,
+     "sequence": "abc",
+     "unbalance_pct": 1.665,
+     "rms": {
+      "A(src1)": 2.6495,
+      "B(src3+1)": 2.6101,
+      "C(src2)": 2.6858
+     },
+     "top_peaks_A": [
+      [
+       49.753,
+       1.0
+      ],
+      [
+       50.2531,
+       0.064
+      ],
+      [
+       42.7526,
+       0.041
+      ],
+      [
+       249.015,
+       0.021
+      ],
+      [
+       57.0035,
+       0.015
+      ],
+      [
+       100.756,
+       0.011
+      ]
+     ],
+     "nan_count": 0
+    }
+   ],
+   "channels": {
+    "A": "src1",
+    "B": "src3 (+1 örnek kaydırma)",
+    "C": "src2",
+    "fs_hz": 4096.0,
+    "unit": "belgelenmemiş"
+   },
+   "inspect_seconds": 22.1
+  },
+  {
+   "id": "garcia_perez_drilled_bar",
+   "label_tag": "[GERÇEK AÇIK VERİ SETİ]",
+   "name": "Direct-on-line start-up currents of a 1 hp induction motor with one rotor bar drilled in 1 mm steps",
+   "source_url": "https://zenodo.org/records/24042759",
+   "access": "Zenodo doğrudan indirme",
+   "license": "CC BY 4.0",
+   "citation": "A. Garcia-Perez, J. J. Rangel-Magdaleno, Zenodo 2026, doi:10.5281/zenodo.24042759; kampanya: Garcia-Perez vd., IEEE SDEMPED 2011, doi:10.1109/DEMPED.2011.6063694",
+   "motor": "WEG 00136APE48T, 3 faz sincap kafesli asenkron, 1 hp, 220 V, 60 Hz, 2 kutup, 28 çubuk",
+   "warnings": [
+    "Tek faz akım, yalnız kalkış (run-up) geçici rejimi; sürekli rejim MCSA'sı için kısa kuyruk var.",
+    "README: 24 kayıtta geç kontaktör kapanması, iki seride kayıp blok, seri içi yük kayması, sağlam/1 mm/2 mm durumları arasında oturum karışıklığı; pens 40 Hz altı için belirtilmemiş."
+   ],
+   "record_index_columns": [
+    "file",
+    "load_setting_pct",
+    "depth_mm",
+    "record",
+    "samples",
+    "usable_until_sample",
+    "time_base_discontinuity",
+    "current_onset_ms",
+    "late_contactor_closing",
+    "current_from_record_start",
+    "switching_spike",
+    "run_up_unfinished_at_5s",
+    "anomalous_start",
+    "run_up_time_s",
+    "run_up_time_reliable"
+   ],
+   "format": ".mat (MATLAB 5, zip içinde)",
+   "n_files": 1650,
+   "disk_bytes": 143279486,
+   "labels": {
+    "0 mm": {
+     "bucket": 0,
+     "n_records": 150,
+     "loads": [
+      "0",
+      "50",
+      "75"
+     ]
+    },
+    "1 mm": {
+     "bucket": 3,
+     "n_records": 150,
+     "loads": [
+      "0",
+      "50",
+      "75"
+     ]
+    },
+    "2 mm": {
+     "bucket": 3,
+     "n_records": 150,
+     "loads": [
+      "0",
+      "50",
+      "75"
+     ]
+    },
+    "3 mm": {
+     "bucket": 3,
+     "n_records": 150,
+     "loads": [
+      "0",
+      "50",
+      "75"
+     ]
+    },
+    "4 mm": {
+     "bucket": 3,
+     "n_records": 150,
+     "loads": [
+      "0",
+      "50",
+      "75"
+     ]
+    },
+    "5 mm": {
+     "bucket": 3,
+     "n_records": 150,
+     "loads": [
+      "0",
+      "50",
+      "75"
+     ]
+    },
+    "6 mm": {
+     "bucket": 3,
+     "n_records": 150,
+     "loads": [
+      "0",
+      "50",
+      "75"
+     ]
+    },
+    "7 mm": {
+     "bucket": 3,
+     "n_records": 150,
+     "loads": [
+      "0",
+      "50",
+      "75"
+     ]
+    },
+    "8 mm": {
+     "bucket": 3,
+     "n_records": 150,
+     "loads": [
+      "0",
+      "50",
+      "75"
+     ]
+    },
+    "9 mm": {
+     "bucket": 3,
+     "n_records": 150,
+     "loads": [
+      "0",
+      "50",
+      "75"
+     ]
+    },
+    "10 mm": {
+     "bucket": 3,
+     "n_records": 150,
+     "loads": [
+      "0",
+      "50",
+      "75"
+     ]
+    }
+   },
+   "quality_columns": [
+    "usable_until_sample"
+   ],
+   "physics_checks": [
+    {
+     "file": "drilled_bar_startups/Arranque - 0 % de carga Buen estado/corriente/I1.mat",
+     "n_samples": 16000,
+     "duration_s": 5.0,
+     "f0_last_1s_hz": 60.01,
+     "rms_last_1s_A": 1.182,
+     "peak_startup_A": 23.64
+    },
+    {
+     "file": "drilled_bar_startups/Arranque - 0% de carga 5 mm/corriente/I26.mat",
+     "n_samples": 16000,
+     "duration_s": 5.0,
+     "f0_last_1s_hz": 60.0,
+     "rms_last_1s_A": 1.213,
+     "peak_startup_A": 23.8
+    },
+    {
+     "file": "drilled_bar_startups/Arranque - 50 % de carga Buen estado/current/I1.mat",
+     "n_samples": 31999,
+     "duration_s": 10.0,
+     "f0_last_1s_hz": 59.97,
+     "rms_last_1s_A": 2.265,
+     "peak_startup_A": 44.3
+    },
+    {
+     "file": "drilled_bar_startups/Arranque - 50% de carga 5 mm/corriente/I26.mat",
+     "n_samples": 16000,
+     "duration_s": 5.0,
+     "f0_last_1s_hz": 59.97,
+     "rms_last_1s_A": 1.924,
+     "peak_startup_A": 21.89
+    },
+    {
+     "file": "drilled_bar_startups/Arranque - 75 % de carga Buen estado/corriente/I1.mat",
+     "n_samples": 31999,
+     "duration_s": 10.0,
+     "f0_last_1s_hz": 60.01,
+     "rms_last_1s_A": 2.89,
+     "peak_startup_A": 23.9
+    },
+    {
+     "file": "drilled_bar_startups/Arranque - 75% de carga 5 mm/corriente/I26.mat",
+     "n_samples": 16000,
+     "duration_s": 5.0,
+     "f0_last_1s_hz": 60.03,
+     "rms_last_1s_A": 2.505,
+     "peak_startup_A": 20.0
+    }
+   ],
+   "channels": {
+    "I": {
+     "fs_hz": 3200.0,
+     "unit": "V (Fluke i200s, 100 mV/A → A = V/0.1)",
+     "phases": 1
+    }
+   },
+   "inspect_seconds": 271.3
+  },
+  {
+   "id": "srp_pump_drive",
+   "label_tag": "[GERÇEK AÇIK VERİ SETİ]",
+   "name": "Experimental Multi-Channel Electrical and Torque Dataset for Operational Regime Classification in Sucker-Rod Pumping Drives",
+   "source_url": "https://zenodo.org/records/24649926",
+   "access": "Zenodo doğrudan indirme (yalnız ham .rar)",
+   "license": "CC BY 4.0",
+   "citation": "Zenodo 24649926 (2026-11-29); kayıttaki ilişkili makale",
+   "motor": "Şebekeye bağlı asenkron makine (3 çift kutup) + ABB ACS800 DTC ile yük emülasyonu yapan ikinci makine",
+   "warnings": [
+    "Pompa gerçek değil: pistonlu pompa yük profili, VFD sürücülü ikinci makineyle laboratuvarda emüle edilmiş.",
+    "1 kHz örnekleme: rulman/kavitasyon geniş bant içeriği için yetersiz; yük rejimi (Kova 2) için uygun.",
+    "Santrifüj pompa değil; kavitasyon sınıfı yok (gaz girişimi ve yetersiz sıvı en yakın karşılıklar)."
+   ],
+   "disk_bytes": 298906845,
+   "extract_tools_tried": [
+    "unrar"
+   ],
+   "n_files": 900,
+   "format": [
+    ".csv"
+   ],
+   "uncompressed_bytes": 799826452,
+   "folders": [
+    "Train dataset - brut/A - Full Load production",
+    "Train dataset - brut/B - High performance",
+    "Train dataset - brut/C - Insufficient liquid supply",
+    "Train dataset - brut/D - Gas influence",
+    "Train dataset - brut/E - Sudden general gas interference",
+    "Train dataset - brut/F - Sudden severe gas interference air lock",
+    "Train dataset - brut/G - Sudden large fluctuations of liquid sup",
+    "Train dataset - brut/H - Foreign metter in the pump",
+    "Train dataset - brut/I - Plunger pull out from the work berrel",
+    "Validation dataset - brut/A - Full Load production",
+    "Validation dataset - brut/B - High performance",
+    "Validation dataset - brut/C - Insufficient liquid supply",
+    "Validation dataset - brut/D - Gas influence",
+    "Validation dataset - brut/E - Sudden general gas interference",
+    "Validation dataset - brut/F - Sudden severe gas interference air lock",
+    "Validation dataset - brut/G - Sudden large fluctuations of liquid sup",
+    "Validation dataset - brut/H - Foreign metter in the pump",
+    "Validation dataset - brut/I - Plunger pull out from the work berrel"
+   ],
+   "example_files": [
+    "Train dataset - brut/A - Full Load production/full_load_production001169.csv",
+    "Train dataset - brut/A - Full Load production/full_load_production001170.csv",
+    "Train dataset - brut/A - Full Load production/full_load_production001171.csv",
+    "Train dataset - brut/A - Full Load production/full_load_production001172.csv",
+    "Train dataset - brut/A - Full Load production/full_load_production001173.csv",
+    "Train dataset - brut/A - Full Load production/full_load_production001174.csv",
+    "Train dataset - brut/A - Full Load production/full_load_production001175.csv",
+    "Train dataset - brut/A - Full Load production/full_load_production001176.csv",
+    "Train dataset - brut/A - Full Load production/full_load_production001177.csv",
+    "Train dataset - brut/A - Full Load production/full_load_production001178.csv",
+    "Train dataset - brut/A - Full Load production/full_load_production001179.csv",
+    "Train dataset - brut/A - Full Load production/full_load_production001180.csv"
+   ],
+   "first_file_head_raw": [
+    "trace_date,Date & Time of Capture:,please see ControlDesk_Capture.DateTime",
+    "trace_headlines,DSP Program Name:,please see ControlDesk_RTProgram.ObjectFile",
+    ",Date & Time of DSP Program:,please see ControlDesk_RTProgram.DateTime",
+    ",Interval:,please see ControlDesk_Capture.Length",
+    ",Delay:,please see ControlDesk_Capture.TriggerDelay",
+    ",Downsampling:,please see ControlDesk_Capture.Downsamping",
+    ",Time Base:,please see ControlDesk_Capture.SamplingPeriod",
+    ",Trigger Signal:,please see ControlDesk_Capture.TriggerSignal",
+    ",Trigger Edge:,please see ControlDesk_Capture.TriggerEdge",
+    ",Trigger Level:,please see ControlDesk_Capture.TriggerLevel",
+    "",
+    "ControlDesk_Description,\"Description\",",
+    ",\"Author\",",
+    ",\"GeneratorVersion\",\"ControlDesk CSV File Format Revision 1.0\"",
+    "",
+    "ControlDesk_RTProgram,\"BoardName\",\"ds1103\"",
+    ",\"DateTime\",\"03/06/2026 05:39:25\"",
+    ",\"ObjectFile\",\"C:\\Adrian\\New\\aaa.ppc\"",
+    "",
+    "ControlDesk_Capture,\"Length\",\"9\"",
+    ",\"Downsampling\",\"10\"",
+    ",\"DateTime\",\"03/06/2026 07:49:16\"",
+    ",\"Task\",\"1\"",
+    ",\"SamplingPeriod\",\"0.0001\"",
+    ",\"TriggerState\",\"on\"",
+    ",\"TriggerSignal\",\"Model Root/Save data/Value\"",
+    ",\"TriggerDelay\",\"0\"",
+    ",\"TriggerLevel\",\"1\"",
+    ",\"TriggerEdge\",\"pos\"",
+    "",
+    "",
+    "trace_size,9001",
+    "trace_types,4,5,5,5,5,5,5,5,5,5",
+    "trace_names,,\"\"\"Model Root\"\"/\"\"CSF_Torque_ref\"\"/\"\"In1\"\"\",\"\"\"Model Root\"\"/\"\"CSF_torque_feedback\"\"/\"\"In1\"\"\",\"\"\"Model Root\"\"/\"\"Ia_GCIM\"\"/\"\"In1\"\"\",\"\"\"Model Root\"\"/\"\"Ib_GCIM\"\"/\"\"In1\"\"\",\"\"\"Model Root\"\"/\"\"Loading torque profile [x360 for scalling]\"\"/\"\"In1\"\"\",\"\"\"Model Root\"\"/\"\"Theta_GCIM 360[deg]\"\"/\"\"In1\"\"\",\"\"\"Model Root\"\"/\"\"Theta_Loading_Unit 360[deg]\"\"/\"\"In1\"\"\",\"\"\"Model Root\"\"/\"\"V12_GCIM\"\"/\"\"In1\"\"\",\"\"\"Model Root\"\"/\"\"V23_GCIM\"\"/\"\"In1\"\"\"",
+    "trace_units,,,,,,,,,,",
+    "trace_values,0,21.835041,25.735474,10.23822,15.101031,78.606147,2.0324707,270.03176,566.1546,-386.74149",
+    ",0.00099997999,21.751903,25.518799,1.4227112,22.750605,78.306852,10.821533,270.16909,573.99323,-235.26666",
+    ",0.00200002,21.668766,25.473022,-5.2378956,26.376702,78.007557,19.610596,270.30642,510.89226,-53.653436",
+    ",0.003,21.586119,25.582886,-10.478226,25.532268,77.710028,28.432617,270.44426,423.09962,122.48008",
+    ",0.00399998,21.503675,25.683594,-17.677558,23.346676,77.413231,37.287598,270.58262,289.451,300.57064"
+   ],
+   "channels": [
+    "t_index",
+    "CSF_Torque_ref",
+    "CSF_torque_feedback",
+    "Ia_GCIM",
+    "Ib_GCIM",
+    "Loading torque profile [x360 for scalling]",
+    "Theta_GCIM 360[deg]",
+    "Theta_Loading_Unit 360[deg]",
+    "V12_GCIM",
+    "V23_GCIM"
+   ],
+   "n_rows_first_file": 9001,
+   "fs_hz_from_header": "SamplingPeriod 0.0001 s × Downsampling 10 → 1000 Hz (dosya başlığı)",
+   "physics_checks": [
+    {
+     "file": "Train dataset - brut/A - Full Load production/full_load_production001169.csv",
+     "n_rows": 9001,
+     "f0_Ia_hz": 50.01,
+     "f0_V12_hz": 50.01,
+     "rms": {
+      "Ia_GCIM": 18.226,
+      "Ib_GCIM": 19.752,
+      "V12_GCIM": 405.344,
+      "V23_GCIM": 409.199
+     },
+     "torque_feedback_mean": 39.823,
+     "Ia_Ib_angle_deg": -117.0
+    },
+    {
+     "file": "Train dataset - brut/D - Gas influence/Gas_influence001382.csv",
+     "n_rows": 9001,
+     "f0_Ia_hz": 50.0,
+     "f0_V12_hz": 50.01,
+     "rms": {
+      "Ia_GCIM": 16.533,
+      "Ib_GCIM": 17.945,
+      "V12_GCIM": 403.287,
+      "V23_GCIM": 403.789
+     },
+     "torque_feedback_mean": 20.214,
+     "Ia_Ib_angle_deg": -120.3
+    },
+    {
+     "file": "Train dataset - brut/H - Foreign metter in the pump/Foreign_matter_in_the_pump001312.csv",
+     "n_rows": 9001,
+     "f0_Ia_hz": 49.99,
+     "f0_V12_hz": 49.99,
+     "rms": {
+      "Ia_GCIM": 18.37,
+      "Ib_GCIM": 19.235,
+      "V12_GCIM": 402.305,
+      "V23_GCIM": 404.047
+     },
+     "torque_feedback_mean": 39.34,
+     "Ia_Ib_angle_deg": -118.6
+    }
+   ],
+   "labels": {
+    "A - Full Load production": {
+     "bucket": 0,
+     "train": 80,
+     "validation": 20
+    },
+    "B - High performance": {
+     "bucket": 0,
+     "train": 80,
+     "validation": 20
+    },
+    "C - Insufficient liquid supply": {
+     "bucket": 2,
+     "train": 80,
+     "validation": 20
+    },
+    "D - Gas influence": {
+     "bucket": 2,
+     "train": 80,
+     "validation": 20
+    },
+    "E - Sudden general gas interference": {
+     "bucket": 2,
+     "train": 80,
+     "validation": 20
+    },
+    "F - Sudden severe gas interference air lock": {
+     "bucket": 2,
+     "train": 80,
+     "validation": 20
+    },
+    "G - Sudden large fluctuations of liquid sup": {
+     "bucket": 2,
+     "train": 80,
+     "validation": 20
+    },
+    "H - Foreign metter in the pump": {
+     "bucket": 2,
+     "train": 80,
+     "validation": 20
+    },
+    "I - Plunger pull out from the work berrel": {
+     "bucket": 2,
+     "train": 80,
+     "validation": 20
+    }
+   },
+   "inspect_seconds": 98.4
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "canakbasss/statoris-m0-dataset-inspect",
+  "title": "statoris-m0-dataset-inspect",
+  "code_file": "inspect_datasets.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "dippatel03/paderborn-db",
+    "antonionicassio3/kaist-rotating-machine-varying-load",
+    "rebecacunha/mit-short-circuit-flux-and-current-signals"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

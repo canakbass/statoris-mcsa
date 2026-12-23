@@ -1,0 +1,13 @@
+{
+  "id": "canakbasss/statoris-verify",
+  "title": "statoris-verify",
+  "code_file": "statoris_verify.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["canakbasss/statoris-m1-unify", "canakbasss/statoris-m1-unify-fix", "canakbasss/statoris-m1-unify-fix2", "canakbasss/statoris-m3-eval"]
+}

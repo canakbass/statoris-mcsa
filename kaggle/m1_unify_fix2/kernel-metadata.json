@@ -1,0 +1,13 @@
+{
+  "id": "canakbasss/statoris-m1-unify-fix2",
+  "title": "statoris-m1-unify-fix2",
+  "code_file": "statoris_m1_unify_fix2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

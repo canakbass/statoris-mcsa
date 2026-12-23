@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+
+kaggle/*/inspect_datasets.py
+kaggle/*/out/
+firmware/build/
+*.db
+*.db-wal
+*.db-shm
+# üretilmiş / büyük Kaggle çıktıları (yeniden üretilebilir; demo dilimleri Kaggle çekirdeğinden indirilir)
+kaggle/*/statoris_*.py
+kaggle/*/out/
+data/processed/
+.pytest_cache/
+*.bin
+gmon.out
+kaggle/verify/statoris_verify.py
+
+# yalnız yerelde kalan çalışma dosyaları
+/is_plani/
+/kaggle/archive/
