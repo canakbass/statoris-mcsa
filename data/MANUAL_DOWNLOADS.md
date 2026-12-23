@@ -3,14 +3,14 @@
 Bu dosyadaki setler otomatik akışa **dahil değildir**. Nedeni giriş gerektirmeleri, 3 GB bütçeyi aşmaları ya da lisanslarının belirsiz olması.
 Veri stratejisi (2 Aralık 2026 kararı): ham veri ve eğitim **Kaggle'da**. Yerele yalnızca demo ve C eşdeğerlik testi için küçük işlenmiş dilimler iner.
 
-## 1. 4TU — Santrifüj pompa motor akımı ve titreşimi (ÖNCELİKLİ, onay bekliyor)
+## 1. 4TU — Santrifüj pompa motor akımı ve titreşimi (öncelikliydi, indirilmedi)
 
 - **Başlık:** Motor Current and Vibration Monitoring Dataset for various Faults in an E-motor-driven Centrifugal Pump
 - **URL:** https://data.4tu.nl/datasets/2b61183e-c14f-4131-829b-cc4822c369d0/2
 - **Makale:** Data in Brief (Şubat 2024), PMC10751838
 - **Neden değerli:** Statoris'in hedef senaryosu olan *asenkron motor + santrifüj pompa* için **3 faz akım + 3 faz gerilim** içeren tek açık set. **Kavitasyon** (Kova 2) var; ayrıca kırık rotor çubuğu ve stator sargı kısa devresi (Kova 3), rulman, eksen kaçıklığı, kaplin ve gevşek ayak (Kova 4) da var.
 - **Sorun:** Tek parça **20,8 GB** `.7z` (md5 `e8507480782a8b948e4c8d78bf9d1ab2`). Sunucu HTTP Range destekliyor, ancak arşivin içini uzaktan listeleme denemesi 4TU'nun hız sınırına takıldı (HTTP 429).
-- **Önerilen yol:** Bir Kaggle çekirdeğinde indirip açmak (çekirdek diski ~20 GB üstüne yetmeyebilir, önce `df` ölçülmeli) ve yalnız seçili sınıfları Kaggle veri setine dönüştürmek. **Kullanıcı onayı gerekli** (>3 GB).
+- **Önerilen yol:** Bir Kaggle çekirdeğinde indirip açmak (çekirdek diski ~20 GB üstüne yetmeyebilir, önce `df` ölçülmeli) ve yalnız seçili sınıfları Kaggle veri setine dönüştürmek. 3 GB sınırını aştığı için yapılmadı.
 
 ## 2. IEEE DataPort — USP üç fazlı asenkron motor kırık rotor çubuğu
 

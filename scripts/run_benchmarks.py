@@ -3,6 +3,8 @@
 Bölümler:
   M2 — Python ↔ saf C eşdeğerlik, süre ve ayak izi (simülatör + yerel açık veri demo dilimleri)
 Kullanım: .venv/bin/python scripts/run_benchmarks.py
+Açık veri dilimleri (data/processed/demo) ve değerlendirme arşivi (kaggle/archive/m3) depoda yoktur.
+Bunlar eksikse sonuç yalnız ekrana yazılır; RESULTS.md'deki açık veri bölümleri silinmesin diye dosyaya dokunulmaz.
 """
 from __future__ import annotations
 
@@ -162,8 +164,11 @@ def main():
         L += section()
     if (ROOT / "edge_server/sim_eval.json").exists():
         L += sim_eval()
-    (ROOT / "docs" / "RESULTS.md").write_text("\n".join(L))
     print("\n".join(L))
+    if glob.glob(str(ROOT / "data/processed/demo/*/*.npz")) and (ROOT / "kaggle/archive/m3/m3_results.json").exists():
+        (ROOT / "docs" / "RESULTS.md").write_text("\n".join(L))
+    else:
+        print("\nAçık veri dilimleri ya da değerlendirme arşivi yok: docs/RESULTS.md değiştirilmedi.", file=sys.stderr)
 
 
 if __name__ == "__main__":

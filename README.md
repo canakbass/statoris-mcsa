@@ -48,12 +48,13 @@ Sinyal yolu: 3 faz akım ve gerilim → 36 öznitelik (simetrik bileşenler, san
 Gerekenler: Python 3.13, `uv`, `gcc`, `make`. Kurulumdan sonra internet gerekmez.
 
 ```bash
+git clone https://github.com/canakbass/statoris-mcsa.git && cd statoris-mcsa
 uv venv --python 3.13 .venv && uv pip install -r requirements.txt
 ./run_demo.sh                 # http://127.0.0.1:8000
 .venv/bin/python -m pytest
 ```
 
-Açık veri setleri depoda değildir. Kaynakları [veri kataloğunda](data/DATASET_CATALOG.md); onlara ihtiyaç duyan testler, veri yoksa atlanır.
+Açık veri setleri depoda değildir. Kaynakları [veri kataloğunda](data/DATASET_CATALOG.md); onlara ihtiyaç duyan testler, veri yoksa atlanır. `scripts/run_benchmarks.py` bu durumda ölçümleri yalnız ekrana yazar, `docs/RESULTS.md` dosyasını değiştirmez.
 
 ## Nerede ne var
 

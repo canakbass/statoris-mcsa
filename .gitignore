@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 data/raw/
+data/inspect_log.txt
 
 kaggle/*/inspect_datasets.py
 kaggle/*/out/

@@ -4,7 +4,7 @@
 #   ./run_demo.sh --telefon  aynı ağdaki telefonlar da bağlanabilir (oturum açma yok: yalnız kendi hotspot'unda kullan)
 set -euo pipefail
 cd "$(dirname "$0")"
-[ -x .venv/bin/python ] || { echo "Sanal ortam yok: uv venv .venv && uv pip install -r requirements.txt"; exit 1; }
+[ -x .venv/bin/python ] || { echo "Sanal ortam yok: uv venv --python 3.13 .venv && uv pip install -r requirements.txt"; exit 1; }
 make -C firmware -s
 host=127.0.0.1
 if [ "${1:-}" = "--telefon" ]; then

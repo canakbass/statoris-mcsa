@@ -2,7 +2,7 @@
 
 Her satır kapanmış bir karardır: **karar · gerekçe · prototipteki karşılığı**.
 v0.2, bağımsız mimari denetimin 30 bulgusunu içerir. Her bulgunun nasıl kapatıldığı **§K**'de listelenir.
-Kullanıcı onayları **§Z**'dedir (Z1–Z3 onaylandı, 2 Aralık 2026). Açık madde yoktur.
+Onaylar **§Z**'dedir (Z1–Z3 onaylandı, 2 Aralık 2026). Açık madde yoktur.
 Mimari ayrıntı: [ARCHITECTURE.md](ARCHITECTURE.md) · Filo: [07 Filo topolojisi](diagrams/07_filo_topolojisi.svg)
 
 Durum etiketleri: **✅ var** (prototipte çalışır) · **◐ basit** (kısaltılmış hâli) · **○ yok** (tasarımda var, prototipte yok; açıkça söylenir)
@@ -176,7 +176,7 @@ Durum etiketleri: **✅ var** (prototipte çalışır) · **◐ basit** (kısalt
 
 ---
 
-## Z. Kullanıcı onayları
+## Z. Onaylar
 
 | # | Konu | Durum |
 |---|---|---|
@@ -184,4 +184,4 @@ Durum etiketleri: **✅ var** (prototipte çalışır) · **◐ basit** (kısalt
 | Z2 | Bağlantı | **Onaylandı (2 Aralık)** → A3. Ethernet varsayılan; OT ağına yalnız salt okunur Modbus TCP/OPC-UA; ikincil izole RS-485 (salt okunur Modbus RTU) |
 | Z3 | VFD | **Onaylandı (2 Aralık)** → B6. "Deneysel / Faz-2 Ar-Ge Hedefi" |
 
-Açık kullanıcı onayı bekleyen madde yoktur.
+Onay bekleyen madde yoktur.

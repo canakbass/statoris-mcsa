@@ -182,7 +182,7 @@ Sonuç kötü çıkarsa o da raporlanır.
 
 ---
 
-## 9. Kaynak bütçesi (hedef, M2'de ölçülecek)
+## 9. Kaynak bütçesi (tasarım tahmini)
 
 | Kalem | Tahmin |
 |---|---|
@@ -196,7 +196,7 @@ Sonuç kötü çıkarsa o da raporlanır.
 
 ---
 
-## 10. Ürün kararları (kullanıcıyla, 2 Aralık 2026)
+## 10. Ürün kararları (2 Aralık 2026)
 
 | Konu | Karar | Ayrıntı |
 |---|---|---|
@@ -221,9 +221,9 @@ Sonuç kötü çıkarsa o da raporlanır.
 | FastAPI + SQLite-WAL: olay, onay, bakım kaydı, uyarısız arıza | Roller, oturum açma, HTTPS, lisans, rapor, destek paketi |
 | Dört sekmeli web arayüzü; internetsiz; telefondan açılır | Android uygulaması, uyarı panosu, Modbus/OPC-UA |
 
-## 12. Açık konular (takipte; karar bekleyen değil)
+## 12. Açık kalan konular (proje durduğunda)
 
 1. KAIST: README'deki 3010 rpm, akımdan okunan ~1455 rpm ile çelişiyor (Description_v1.pdf ile netleşecek; büyük olasılıkla aktarma sonrası mil).
-2. Bağımsız kayma kestiriminin (f ± f_r) açık verilerde ne sıklıkla çalıştığı M2'de ölçülecek.
-3. 1F modunda sanal torkun hata payı simülatörde ölçülecek.
-4. 4TU santrifüj pompa seti (kavitasyon, 3I+3V, 20,8 GB): kullanıcı onayı bekliyor (MANUAL_DOWNLOADS.md).
+2. Bağımsız kayma kestirimi (f ± f_r) açık verilerin çoğunda nadiren çalışıyor: pencerelerin %0–36'sı, yalnız Wang'da %100 ([RESULTS.md](RESULTS.md), E4).
+3. 1F modunda sanal torkun 3F'den farkı yalnız dengeli şebekede ölçüldü (SRP, %95 ≤ %1,8). Dengesiz şebekede ölçülmedi.
+4. 4TU santrifüj pompa seti (kavitasyon, 3I+3V, 20,8 GB) indirilmedi ([MANUAL_DOWNLOADS.md](../data/MANUAL_DOWNLOADS.md)).
